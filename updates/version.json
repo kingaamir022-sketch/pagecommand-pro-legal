@@ -1,8 +1,9 @@
 {
- "app": "PageCommand Pro",
- "version": "2.51.1",
- "notes": "Fix (verified 2026-12-02): the '+ Add Profile' dropdown menu would not open on the Profiles page, blocking the whole add-profile flow. The button now opens the Add Profile form directly \u2014 no dropdown (label drops the chevron). Token and Bulk stay reachable as buttons inside the form card, reusing the existing modals and submit handlers. Quick Add \u2192 Add Profile opens the same form. Everything else is unchanged: same form fields, same Add Profile submit flow, same row buttons afterwards (Connect with Meta / Scan Pages / Token se Connect), same OAuth start route. No new Meta scope or endpoint.",
- "package": "update-2.51.1.json",
- "packageSha256": "be878429263c0a932827e1a50a1ba3de404fce6dca7404b21b42b3fef87f3a66",
- "publishedAt": "2026-12-03T07:03:04.213007+00:00"
+  "app": "PageCommand Pro",
+  "version": "2.51.2",
+  "notes": "v2.51.2 — full-project audit fixes (2026-12-03) + Video Manager live updates: license secret now per-install generated (existing keys grandfathered); token encryption key per-install generated with legacy fallback + re-encryption; backup export strips sessions, credential hashes and profile tokens (OWNER-only); restore validates users/roles, drops sessions, bumps epoch; corrupt db.json archived instead of wiped; scheduler tick + restarts crash-guarded; global process error handlers; updates require https feeds + signed manifests; Add Profile form, cards and headings fully translated (en/ur); new uploads appear in Video Manager immediately (server snapshot) with live measured byte-level upload percent; view persists across reload. CSRF + session rotation stay for v2.56.0.",
+  "package": "update-2.51.2.json",
+  "packageSha256": "34a3e7461a0834fb9a2de3470917c8d98e6f0f1f94b7955712ace3e3d8cbaaf5",
+  "publishedAt": "2026-12-03T11:46:14.970173+00:00",
+  "signature": "7PHFvOBnb7CbHaOckxkolEats0i7jmdZB+Ue7yFyvuLddEHpKlucqp/BjfvNZmgHzPrz6swTBjKBtdhCfdbNDg=="
 }
