@@ -1,8 +1,8 @@
 {
  "app": "PageCommand Pro",
- "version": "2.51.0",
- "notes": "Cross-Page upload guard (user rule 2026-11-17): a video uploaded once is NEVER uploaded again on ANY listed Page. SHA-256 registry lookup across all listed Pages blocks at scan and at worker pickup (move to duplicate/, DUPLICATE_SKIPPED with the original postId, UPLOAD_DUPLICATE_CROSS_PAGE alert naming both Pages + first-upload date). Thorough check: the target Page's recorded videos are also consulted by normalized caption text (no local duration exists, so this signal is text-only and labelled 'lagta hai'). Approval flow: when the original is confirmed GONE from its original Page, the upload waits up to exactly 2 minutes for Approve/Reject in the Upload Manager (no answer uploads anyway); a never-scanned original is a safe hard block with a scan hint. Duplicates view gains a registry-proven cross-Page section (SHA-256 proof, stronger than text+duration groups). CUSTOMER reads the new endpoint/panel with zero 403s.",
- "package": "update-2.51.0.json",
- "packageSha256": "4f855f0e78d50a39e05224568aca0426eb42aad0c798b39d893f595a931f734a",
- "publishedAt": "2026-11-17T10:03:51.980464+00:00"
+ "version": "2.51.1",
+ "notes": "Fix (verified 2026-12-02): the '+ Add Profile' dropdown menu would not open on the Profiles page, blocking the whole add-profile flow. The button now opens the Add Profile form directly \u2014 no dropdown (label drops the chevron). Token and Bulk stay reachable as buttons inside the form card, reusing the existing modals and submit handlers. Quick Add \u2192 Add Profile opens the same form. Everything else is unchanged: same form fields, same Add Profile submit flow, same row buttons afterwards (Connect with Meta / Scan Pages / Token se Connect), same OAuth start route. No new Meta scope or endpoint.",
+ "package": "update-2.51.1.json",
+ "packageSha256": "be878429263c0a932827e1a50a1ba3de404fce6dca7404b21b42b3fef87f3a66",
+ "publishedAt": "2026-12-03T07:03:04.213007+00:00"
 }
