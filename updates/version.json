@@ -1,9 +1,9 @@
 {
   "app": "PageCommand Pro",
-  "version": "2.51.2",
-  "notes": "v2.51.2 — full-project audit fixes (2026-12-03) + Video Manager live updates: license secret now per-install generated (existing keys grandfathered); token encryption key per-install generated with legacy fallback + re-encryption; backup export strips sessions, credential hashes and profile tokens (OWNER-only); restore validates users/roles, drops sessions, bumps epoch; corrupt db.json archived instead of wiped; scheduler tick + restarts crash-guarded; global process error handlers; updates require https feeds + signed manifests; Add Profile form, cards and headings fully translated (en/ur); new uploads appear in Video Manager immediately (server snapshot) with live measured byte-level upload percent; view persists across reload. CSRF + session rotation stay for v2.56.0.",
-  "package": "update-2.51.2.json",
-  "packageSha256": "34a3e7461a0834fb9a2de3470917c8d98e6f0f1f94b7955712ace3e3d8cbaaf5",
-  "publishedAt": "2026-12-03T11:46:14.970173+00:00",
-  "signature": "7PHFvOBnb7CbHaOckxkolEats0i7jmdZB+Ue7yFyvuLddEHpKlucqp/BjfvNZmgHzPrz6swTBjKBtdhCfdbNDg=="
+  "version": "2.51.3",
+  "notes": "v2.51.3 — safe fixes during pending App Review: duplicate-access ghosts pruned on delete + POST dedupe + active-only counts + one-click cleanup; Transferred Pages needs a real transfer; failed view renders show error + Retry; saved theme applies before first paint; pagerHtml singularises '1 item'; docs META_SETUP stale business_management removed. No scope, login, API or Graph version change.",
+  "package": "update-2.51.3.json",
+  "packageSha256": "196dc648c7b81605fd8f37bd00fa44f196bdd38cfbd1f4b2f0da4953507425c2",
+  "publishedAt": "2026-12-03T16:00:14.801215+00:00",
+  "signature": "dJTVc1/wv8TmrZKJfTl9RJpt01PUDVqPHQ1quIHZpDOwX5Nc+flbmJKM3fJAthbx9adEAq3bVVoxrtZdr1FeCg=="
 }
