@@ -1,9 +1,9 @@
 {
   "app": "PageCommand Pro",
-  "version": "2.51.3",
-  "notes": "v2.51.3 — safe fixes during pending App Review: duplicate-access ghosts pruned on delete + POST dedupe + active-only counts + one-click cleanup; Transferred Pages needs a real transfer; failed view renders show error + Retry; saved theme applies before first paint; pagerHtml singularises '1 item'; docs META_SETUP stale business_management removed. No scope, login, API or Graph version change.",
-  "package": "update-2.51.3.json",
-  "packageSha256": "196dc648c7b81605fd8f37bd00fa44f196bdd38cfbd1f4b2f0da4953507425c2",
-  "publishedAt": "2026-12-03T16:00:14.801215+00:00",
-  "signature": "dJTVc1/wv8TmrZKJfTl9RJpt01PUDVqPHQ1quIHZpDOwX5Nc+flbmJKM3fJAthbx9adEAq3bVVoxrtZdr1FeCg=="
+  "version": "2.51.4",
+  "notes": "v2.51.4 — Upload Manager Manual/Auto choice. Manual default keeps the old reviewed flow and ignores list files. Auto is opt-in: numbered titles/captions/scripts match strictly by number with preview, held-row reasons, edit pause, and a server-enforced 5-minute final rescan; no lists falls back to the old system. No Facebook Login, OAuth redirect, scopes, permissions, or Meta API logic change.",
+  "package": "update-2.51.4.json",
+  "packageSha256": "0045baab85ae1e209283c6bcf52dd073b6ac5299603169103450439850abdb74",
+  "publishedAt": "2026-12-20T18:30:09.508071+00:00",
+  "signature": "ei91Xc+CUX65V51dtf/BdCc9RJ4hcprVmuEZpp4iLHHobkOJlddwXKIK1x0G1UGYdad3Ew7WhQe9ttFEJr1oBA=="
 }
