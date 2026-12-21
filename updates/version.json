@@ -1,9 +1,9 @@
 {
   "app": "PageCommand Pro",
-  "version": "2.51.4",
-  "notes": "v2.51.4 — Upload Manager Manual/Auto choice. Manual default keeps the old reviewed flow and ignores list files. Auto is opt-in: numbered titles/captions/scripts match strictly by number with preview, held-row reasons, edit pause, and a server-enforced 5-minute final rescan; no lists falls back to the old system. No Facebook Login, OAuth redirect, scopes, permissions, or Meta API logic change.",
-  "package": "update-2.51.4.json",
-  "packageSha256": "0045baab85ae1e209283c6bcf52dd073b6ac5299603169103450439850abdb74",
-  "publishedAt": "2026-12-20T18:30:09.508071+00:00",
-  "signature": "ei91Xc+CUX65V51dtf/BdCc9RJ4hcprVmuEZpp4iLHHobkOJlddwXKIK1x0G1UGYdad3Ew7WhQe9ttFEJr1oBA=="
+  "version": "2.51.5",
+  "notes": "v2.51.5 — Live-mode Connect fix. Meta Live mode rejects the localhost OAuth redirect, so Connect now returns through a secure HTTPS broker page that forwards straight back to the app on your own PC. No scope, permission, or Meta API change. Meta console: App domains kingaamir022-sketch.github.io and Valid OAuth Redirect URI https://kingaamir022-sketch.github.io/pagecommand-pro-legal/oauth/callback.html.",
+  "package": "update-2.51.5.json",
+  "packageSha256": "2bf11ce5306935b9bc7cf35cfe8975fd36e92312809c9df61413f19447994c3b",
+  "publishedAt": "2026-12-21T16:28:13.829838+00:00",
+  "signature": "M9lmaLVgJ2zpLitvMp/UwrjnYAtx5t+MOVn9qS+PpSd04mcEYyqTqGBGxxR2IW7Pfr2CIpErYHHAPKwffnHdDA=="
 }

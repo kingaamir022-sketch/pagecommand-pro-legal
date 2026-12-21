@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>PageCommand Pro — Connecting…</title>
+<style>
+  body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center; background: #f5f7fc; color: #111b35; }
+  .card { background: #fff; border: 1px solid #e3e8f4; border-radius: 16px; padding: 32px 36px; max-width: 420px; margin: 16px; text-align: center; box-shadow: 0 8px 30px rgba(17,27,53,.08); }
+  h1 { font-size: 20px; margin: 0 0 8px; }
+  p { margin: 6px 0; color: #4a5878; line-height: 1.5; }
+  a.btn { display: inline-block; margin-top: 16px; padding: 10px 22px; border-radius: 10px; background: #315ef7; color: #fff; text-decoration: none; font-weight: 600; }
+</style>
+</head>
+<body>
+<div class="card">
+  <h1>Connecting…</h1>
+  <p>Connect ho raha hai… PageCommand Pro par wapas bheja ja raha hai.</p>
+  <p>If this page does not move on its own, click the button below.<br>
+     Agar page khud aage na barhe to neeche wala button dabayen.</p>
+  <a class="btn" id="go" href="http://localhost:4790/api/meta/oauth/callback">Continue to PageCommand Pro / PageCommand Pro par jayen</a>
+</div>
+<script>
+  // OAuth redirect broker: Meta (Live mode) only accepts an HTTPS redirect
+  // URI on a real domain, while PageCommand Pro runs on the user's own PC.
+  // This static page forwards the full query string (code, state, or error
+  // params) untouched to the app's local callback. Nothing is stored,
+  // logged, or sent anywhere else.
+  (function () {
+    var target = 'http://localhost:4790/api/meta/oauth/callback' + window.location.search;
+    document.getElementById('go').href = target;
+    window.location.replace(target);
+  })();
+</script>
+</body>
+</html>
