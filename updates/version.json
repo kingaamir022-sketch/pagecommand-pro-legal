@@ -1,9 +1,9 @@
 {
   "app": "PageCommand Pro",
-  "version": "2.52.0",
-  "notes": "v2.52.0 redesign shell/design foundation (inline SVG icons, sticky header + overflow, sidebar rail, tokens, EmptyState/Skeleton, Help FAQ + legal links) + views counting fix (page_media_view content views, fb_reels_total_plays) + Monetized badge and CM setup/payout states. Broker redirect from v2.51.5 retained.",
-  "package": "update-2.52.0.json",
-  "packageSha256": "950a63697be8a3e464ae8ef0a000eb31257cd04364aa0b96e0c5d0991e4ba164",
-  "publishedAt": "2026-12-22T01:55:11.878461+00:00",
-  "signature": "NjLuNRzpNX/ngb07PCBSaaPC5Y4WO+LsFJkqdOHaqwZ/BlldLK+VT4Ii7gaTNhHbpdsNmoc2UfdrwFKq3k28Ag=="
+  "version": "2.53.0",
+  "notes": "v2.53.0 Connect Link + QR profile add (one-time link, paste in Chrome where profile is logged in) + Graph API v27.0. If .env pins META_GRAPH_VERSION=v21.0 remove that line.",
+  "package": "update-2.53.0.json",
+  "packageSha256": "dd8bad21624c6629b69744486e9d7b0b083964b89971916087cd68f4f6cc52e7",
+  "publishedAt": "2026-12-22T02:39:33.857878+00:00",
+  "signature": "TwgYSJpCvBYQznA0kj8mqYT0I+IQmPN3p4416Ce5vudUXxCRuzudjmDyVdHfwSAWaMJgUWL9Jhw8WOFRYIKiBg=="
 }
