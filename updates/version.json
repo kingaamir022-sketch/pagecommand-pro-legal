@@ -1,9 +1,9 @@
 {
   "app": "PageCommand Pro",
-  "version": "2.55.0",
-  "notes": "v2.55.0 — Content Calendar, scheduled-post reschedule, Page Detail drawer, Publishing History stats + CSV, Best Times schedule shortcut; plus v2.54.0 App Review readiness (debug_token, Review Readiness, i18n cleanup). No permission or scope change.",
-  "package": "update-2.55.0.json",
-  "packageSha256": "8efba5275e1b4cb8ceee8a5e716dd9d85b295f8b659425a8d0a8b56b54b12ac0",
-  "publishedAt": "2026-12-22T04:30:36.260060+00:00",
-  "signature": "ocR2UgAzjS9MlQsZRbKvnIWJ1ElJ1Xtu76sveEKgyNYyRFQ9OXC6YjYN9LROZ9Az2ZEZgzZ3lny8T85XsmN1DA=="
+  "version": "2.59.0",
+  "notes": "Redesign phases: setup wizard, command palette, approval workflow, white-label reports, auto-backup, TOTP 2FA + security fixes",
+  "package": "update-2.59.0.json",
+  "packageSha256": "8df099476178b71439d3ed540db08b044dee918584e181483f78ac0c088381e8",
+  "publishedAt": "2026-12-22T13:21:25.982389+00:00",
+  "signature": "JuU2D6Z6uxX3jsKYN8yQ93+f4shSsA021XL4OTfAiDY/yNQyUGpdMFkp6GxoinDzp/UeJMzIDfETZp8mcqrRCA=="
 }
