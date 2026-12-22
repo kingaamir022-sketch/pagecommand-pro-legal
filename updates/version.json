@@ -1,9 +1,9 @@
 {
   "app": "PageCommand Pro",
-  "version": "2.59.0",
-  "notes": "Redesign phases: setup wizard, command palette, approval workflow, white-label reports, auto-backup, TOTP 2FA + security fixes",
-  "package": "update-2.59.0.json",
-  "packageSha256": "8df099476178b71439d3ed540db08b044dee918584e181483f78ac0c088381e8",
-  "publishedAt": "2026-12-22T13:21:25.982389+00:00",
-  "signature": "JuU2D6Z6uxX3jsKYN8yQ93+f4shSsA021XL4OTfAiDY/yNQyUGpdMFkp6GxoinDzp/UeJMzIDfETZp8mcqrRCA=="
+  "version": "2.60.0",
+  "notes": "Premium redesign: design system, dashboard, all views, light/dark",
+  "package": "update-2.60.0.json",
+  "packageSha256": "5645ac8fe65267bee1f32d35df54018711efb47d767caf474f3c1949a0742478",
+  "publishedAt": "2026-12-22T16:11:53.060577+00:00",
+  "signature": "QdIQ45VhFTz8zhmbE/7zm56P2RWnBy0WACLNl7WLFN8NI3OA5d/9bki9m97Mn9PdboPg73AZ5DC+guO0JxFdAw=="
 }
