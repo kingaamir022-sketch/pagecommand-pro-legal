@@ -1,9 +1,9 @@
 {
   "app": "PageCommand Pro",
-  "version": "2.53.0",
-  "notes": "v2.53.0 Connect Link + QR profile add (one-time link, paste in Chrome where profile is logged in) + Graph API v27.0. If .env pins META_GRAPH_VERSION=v21.0 remove that line.",
-  "package": "update-2.53.0.json",
-  "packageSha256": "dd8bad21624c6629b69744486e9d7b0b083964b89971916087cd68f4f6cc52e7",
-  "publishedAt": "2026-12-22T02:39:33.857878+00:00",
-  "signature": "TwgYSJpCvBYQznA0kj8mqYT0I+IQmPN3p4416Ce5vudUXxCRuzudjmDyVdHfwSAWaMJgUWL9Jhw8WOFRYIKiBg=="
+  "version": "2.55.0",
+  "notes": "v2.55.0 — Content Calendar, scheduled-post reschedule, Page Detail drawer, Publishing History stats + CSV, Best Times schedule shortcut; plus v2.54.0 App Review readiness (debug_token, Review Readiness, i18n cleanup). No permission or scope change.",
+  "package": "update-2.55.0.json",
+  "packageSha256": "8efba5275e1b4cb8ceee8a5e716dd9d85b295f8b659425a8d0a8b56b54b12ac0",
+  "publishedAt": "2026-12-22T04:30:36.260060+00:00",
+  "signature": "ocR2UgAzjS9MlQsZRbKvnIWJ1ElJ1Xtu76sveEKgyNYyRFQ9OXC6YjYN9LROZ9Az2ZEZgzZ3lny8T85XsmN1DA=="
 }
