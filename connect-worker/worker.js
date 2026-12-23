@@ -84,7 +84,10 @@ function verifyIdentity(expected, identity) {
   const exp = expected || { id: null, username: null };
   const act = identityFromUrl(identity && identity.link);
   if (identity && identity.id != null && String(identity.id) !== '') act.id = String(identity.id);
-  if (exp.id && act.id) return exp.id === act.id;
+  if (exp.id && act.id && exp.id === act.id) return true;
+  if (exp.id && act.id && exp.idKind === 'meta') return false;
+  // URL/global id vs app-scoped /me id: not comparable, never refuse
+  // on that alone (v2.64.3). Username mismatch still refuses.
   if (exp.username && act.username) return exp.username === act.username;
   return true; // not determinable: the one-time state remains the gate
 }

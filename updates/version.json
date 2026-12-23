@@ -1,9 +1,9 @@
 {
   "app": "PageCommand Pro",
-  "version": "2.64.2",
-  "notes": "Access ghost-repair (2 profiles sahi), Connect Link relay phase 2 (RDP/IXBrowser/phone), Comments/Inbox gates, views dedupe",
-  "package": "update-2.64.2.json",
-  "packageSha256": "f2ba5bf809f855932f3a42af6000134e67ce62015e8478dd5d41b9193c84eb49",
-  "publishedAt": "2026-12-23T15:52:42.190173+00:00",
-  "signature": "cQhxAb9Rfyn/MAXHGYRE6chV3sspvjhaWlp4ZmTKN6GY90X17dFKfYlMRWtv4UROy70RtGWo2bJfnCaccKRnBg=="
+  "version": "2.64.3",
+  "notes": "Connect Link Ghalat profile fix, scheduled wali Page par upload block, AI label auto ON toggle",
+  "package": "update-2.64.3.json",
+  "packageSha256": "72641529e919486414bd9a01dd3f48946fc74c0f1c441991b2e9f8bf6e9f7e79",
+  "publishedAt": "2026-12-23T17:29:40.336235+00:00",
+  "signature": "KKPhwbNqa0grfLNXwioOO7sstiw7Rehmd73okvh+6SpMBjKGu/EwtIEiO1FvJ7cbNlbupYoDvy5/fpCCikhtBA=="
 }
