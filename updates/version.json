@@ -1,9 +1,9 @@
 {
   "app": "PageCommand Pro",
-  "version": "2.64.0",
-  "notes": "Complete: updater resilience (5-min, 3 attempts), Profiles cards, small-elements + complete screen-by-screen audit, nothing clipped, nothing fake",
-  "package": "update-2.64.0.json",
-  "packageSha256": "d8fa66a341f48ba01be0c189198237d15954731f1ac1297c812fed846b4e9561",
-  "publishedAt": "2026-12-23T13:27:28.022306+00:00",
-  "signature": "Whdru5MzYfc7xshXc+OopDVuhhMEGPkUNFQVkDVqm0pBTxXmPFIpIcb83atRPnKV5ZaXfRAppXrduyfjr2MEBQ=="
+  "version": "2.64.1",
+  "notes": "Slim delta: compact professional design, Profile Health cards, access-risk fix (2 profiles sahi ginay jayenge), updater resilience",
+  "package": "update-2.64.1.json",
+  "packageSha256": "5dd05c7e973795a19b35d3e5f1bb15477b8f68561db2029ce0b3e2c9531428d9",
+  "publishedAt": "2026-12-23T14:25:53.287580+00:00",
+  "signature": "GQ86uB9jrw0NID0duE5MY4BJ0sgVQAkVL9bXBSZliVPxiflpg8LqmHa0hHBKn4oIuId3nCxtyf+thhMnhsMkCA=="
 }
