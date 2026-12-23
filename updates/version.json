@@ -1,9 +1,9 @@
 {
   "app": "PageCommand Pro",
-  "version": "2.63.0",
-  "notes": "Design phases 1-7 combined: A-to-Z professional design, nothing clipped, nothing fake",
-  "package": "update-2.63.0.json",
-  "packageSha256": "e0d3a6f55bc363cd2cd78c6dc8961489b2b7c5f8ebf102cfb78cc2fa31c1492a",
-  "publishedAt": "2026-12-23T05:47:16.071996+00:00",
-  "signature": "EQ21cvdYKLLeVg35GMZgSqRN9OWFllLodF2llouZnfwLdbwoZmNgKzLJjQI/O1yasAOdqfAHopuXXkYQik1YBA=="
+  "version": "2.64.0",
+  "notes": "Complete: updater resilience (5-min, 3 attempts), Profiles cards, small-elements + complete screen-by-screen audit, nothing clipped, nothing fake",
+  "package": "update-2.64.0.json",
+  "packageSha256": "d8fa66a341f48ba01be0c189198237d15954731f1ac1297c812fed846b4e9561",
+  "publishedAt": "2026-12-23T13:27:28.022306+00:00",
+  "signature": "Whdru5MzYfc7xshXc+OopDVuhhMEGPkUNFQVkDVqm0pBTxXmPFIpIcb83atRPnKV5ZaXfRAppXrduyfjr2MEBQ=="
 }
