@@ -1,9 +1,9 @@
 {
   "app": "PageCommand Pro",
-  "version": "2.61.0",
-  "notes": "Premium redesign round 2: every module banner, stat strips, media cards",
-  "package": "update-2.61.0.json",
-  "packageSha256": "77fe71939cf29bc3258c4bccbb5c251389ee4075ee48fc3b1fe58e196f9bc381",
-  "publishedAt": "2026-12-22T16:47:57.134226+00:00",
-  "signature": "sFjYUikkk77YekG0JzKhzwtmzj9CEbkUQQDgJwBMySpCQTX8Sr8EkvCgFYmrSqAEsGhwdZdX9zLxI11MeHTpAA=="
+  "version": "2.63.0",
+  "notes": "Design phases 1-7 combined: A-to-Z professional design, nothing clipped, nothing fake",
+  "package": "update-2.63.0.json",
+  "packageSha256": "e0d3a6f55bc363cd2cd78c6dc8961489b2b7c5f8ebf102cfb78cc2fa31c1492a",
+  "publishedAt": "2026-12-23T05:47:16.071996+00:00",
+  "signature": "EQ21cvdYKLLeVg35GMZgSqRN9OWFllLodF2llouZnfwLdbwoZmNgKzLJjQI/O1yasAOdqfAHopuXXkYQik1YBA=="
 }
