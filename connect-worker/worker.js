@@ -154,7 +154,7 @@ export default {
         const redirectUri = url.origin + '/oauth/callback';
         const ex = await graphJson('https://graph.facebook.com/' + GRAPH + '/oauth/access_token?client_id=' + encodeURIComponent(env.META_APP_ID) +
           '&client_secret=' + encodeURIComponent(env.META_APP_SECRET) + '&redirect_uri=' + encodeURIComponent(redirectUri) + '&code=' + encodeURIComponent(code));
-        if (!ex.access_token) throw new Error('exchange failed');
+        if (!ex.access_token) throw new Error('exchange failed: ' + ((ex.error && (ex.error.message || ex.error.code)) || 'unknown'));
         let token = ex.access_token, expiresIn = ex.expires_in || null;
         const ll = await graphJson('https://graph.facebook.com/' + GRAPH + '/oauth/access_token?grant_type=fb_exchange_token&client_id=' + encodeURIComponent(env.META_APP_ID) +
           '&client_secret=' + encodeURIComponent(env.META_APP_SECRET) + '&fb_exchange_token=' + encodeURIComponent(token));
@@ -170,7 +170,7 @@ export default {
         await kv.put('result:' + claimId, JSON.stringify({ status: 'ready', payload: sealed }), { expirationTtl: 900 });
         return htmlPage('Connect ho gaya ✓', 'Profile PageCommand Pro mein connect ho rahi hai. Yeh tab band kar sakte hain.');
       } catch (e) {
-        await kv.put('result:' + claimId, JSON.stringify({ status: 'failed', reason: 'exchange-failed' }), { expirationTtl: 900 });
+        await kv.put('result:' + claimId, JSON.stringify({ status: 'failed', reason: 'exchange-failed', detail: String(e && e.message || '').slice(0,200) }), { expirationTtl: 900 });
         return htmlPage('Connect nahi hua', 'Meta se permission mukammal nahi hui. App se naya link bana kar dobara koshish karein.');
       }
     }
