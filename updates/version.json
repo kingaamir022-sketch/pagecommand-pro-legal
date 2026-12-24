@@ -1,9 +1,9 @@
 {
   "app": "PageCommand Pro",
-  "version": "2.65.3",
-  "notes": "Welcome banner apna text, naam aur business link; topbar fit",
-  "package": "update-2.65.3.json",
-  "packageSha256": "527cad6be881c13b2dc9885645772413ee9de19dcee9c376968097c4dfac7593",
-  "publishedAt": "2026-12-24T04:43:17.585153+00:00",
-  "signature": "nNqUiow0tTSwa5G7rghYx0YF4g88Luj1fKcYINLoTYj5f5DBCdslDIZPDypdJvsByvNwcAmRfc8QMxPms2PbAg=="
+  "version": "2.65.4",
+  "notes": "Banner par social icons: Facebook WhatsApp Channel Group Telegram YouTube, Settings mein link boxes",
+  "package": "update-2.65.4.json",
+  "packageSha256": "e8a6c4e4a7d493b65af7cb5fed3e4c74cbb781fcfcf0b208c78f95a26b332052",
+  "publishedAt": "2026-12-24T04:51:44.048089+00:00",
+  "signature": "tCvytOCn/nl0trtthHbP09OjrF0yiJtdmtHrDk7zot+Q7BgqQbUzWjdS4eIr7KA7rMkphZDAOSwFwCx1emdQDQ=="
 }
