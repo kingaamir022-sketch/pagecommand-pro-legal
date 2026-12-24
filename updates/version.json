@@ -1,9 +1,9 @@
 {
   "app": "PageCommand Pro",
-  "version": "2.76.4",
-  "notes": "Normal Facebook size A-Z: compact banner, sidebar labels full clear, shortcuts/search normal, kuch clipped/faded nahi",
-  "package": "update-2.76.4.json",
-  "packageSha256": "9980ccad0f78dde2a20b6b764303f7b8d049c4d78556ea0312dda5b3d805768c",
-  "publishedAt": "2026-12-24T09:30:44.305704+00:00",
-  "signature": "PiemQzIvluXy8jFMfSvl+sxMpivLLQ/yaK+WICnk5dvvyCJq3d3Ojwi3/wKuef2/f1UKa9iWzdCkTmxRUsevCQ=="
+  "version": "2.76.5",
+  "notes": "Compact profile/page cards 100% zoom, Add Profile Profiles par, Settings/Help overlap fix SMTP Notifications mein, sidebar/shortcuts normal dashboard ghost overlap fix",
+  "package": "update-2.76.5.json",
+  "packageSha256": "36c7c645478e3493d8ad7634297f47d553c0f1251500af01c8d6527d5e5e14b1",
+  "publishedAt": "2026-12-24T09:56:50.361134+00:00",
+  "signature": "VSPhTWLV+2Ce++veH79LYmKBS6eFAzXuFUDdy0RMtbyFH0QqkIf0bvlgq/g95jJEhQd8oTGLJwCGdZ/uuZf8AA=="
 }
