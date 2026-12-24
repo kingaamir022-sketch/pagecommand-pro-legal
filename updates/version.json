@@ -1,9 +1,9 @@
 {
   "app": "PageCommand Pro",
-  "version": "2.76.6",
-  "notes": "Content/Uploading hub, shortcuts/sidebar normal, doubles fix Help/Add Profile/Page Photos hub",
-  "package": "update-2.76.6.json",
-  "packageSha256": "34092e365ac9ea033ae0fe6bff1ebc4b8ee5809fa432c3fda76c1f0b36644376",
-  "publishedAt": "2026-12-24T11:12:27.232218+00:00",
-  "signature": "QISaXlnIyPuAK857VkNZnauoLNVD3nTPQwFyQWKxS+LVw4IPAQ4JAtcu0PnfaTMEHrT2njnYt0iQRdbyXBhqCg=="
+  "version": "2.76.7",
+  "notes": "One-home Sign out/Excel/Settings switcher-only, filled two-tone icons, compact banner, search/top label fix, bell asal count, normal rows, Quick Shortcuts duplicate gone",
+  "package": "update-2.76.7.json",
+  "packageSha256": "a2ee7407ace75711e5c927279b11a0c1660d7cfdda2349053c9e9b1640010507",
+  "publishedAt": "2026-12-24T13:22:45.666902+00:00",
+  "signature": "mvNWwQLC9kIXl7DhRcd8fhzEkgdokvDN9wRqZDlHmK4kjhJ547+HOWFcjkJASCJrzgD+O42eofLGngQzqho4BQ=="
 }
