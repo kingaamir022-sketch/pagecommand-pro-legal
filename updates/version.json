@@ -1,9 +1,9 @@
 {
   "app": "PageCommand Pro",
-  "version": "2.76.0",
-  "notes": "One-home dedupe: Add Profile switcher-only, Excel/backup/theme/language/settings/help duplicates removed",
-  "package": "update-2.76.0.json",
-  "packageSha256": "d674b95af7a0a2d46c9f06b4fca00b4e128ee13e883d3b9f30c59ba315fefd80",
-  "publishedAt": "2026-12-24T07:05:48.037275+00:00",
-  "signature": "JUy+hfMfMpIUaQQgd+qfvLbXgZDY+Z/7z5l/Q8wV9gl90tK7nLN4zmP32IiS8VxdfEYEM6PTCumqQgS8jeSeAw=="
+  "version": "2.76.1",
+  "notes": "Facebook jaisa profile switcher + list audit fixes + Page roles",
+  "package": "update-2.76.1.json",
+  "packageSha256": "75694fa8ead911402266f9889b0dc7f08981be576a5f1223664db7387018bea0",
+  "publishedAt": "2026-12-24T07:46:41.817839+00:00",
+  "signature": "pM5D/9A7gZzS3WvG48lEyPf+Eoh36lK4mBRm5fJVDJ+t2kCdAsVGv0cEiSCvOyXZvDPpxNFOM2yJhOfL6hsKAA=="
 }
