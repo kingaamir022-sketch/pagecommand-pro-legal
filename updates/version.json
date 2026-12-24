@@ -1,9 +1,9 @@
 {
   "app": "PageCommand Pro",
-  "version": "2.76.8",
-  "notes": "Item7 strict one-home: Excel download sirf profile switcher (Pages/Backups contextual buttons gone), Add Profile card sirf switcher (Profiles view se hata), Help text switcher wala",
-  "package": "update-2.76.8.json",
-  "packageSha256": "b25fee810dd1347e8fb1292d6970bc919c899c7905ccc9ea6afd1bc90ebdcafc",
-  "publishedAt": "2026-12-24T16:36:26.364450+00:00",
-  "signature": "SgawQGovpsvM9WCOsSS3jZeZCgoRtrTVbjesft5oCZX62Dtl/trdtf/8SbK5rKR47d1S0oI27dXvhrttTRgnBA=="
+  "version": "2.76.9",
+  "notes": "Safai: Backup banner switcher wala; Missing/Scan/Change CSV sirf profile switcher mein",
+  "package": "update-2.76.9.json",
+  "packageSha256": "c2970414b36cf1ef7b0e855ff633a560d9048c42da6af586c50e3440dfda6cd4",
+  "publishedAt": "2026-12-24T19:56:04.456852+00:00",
+  "signature": "EzO+uBvqY8qBzN+OwcLb23U2LEHRCdyGbccm2vTwAh2AOfwsIV1SXSHoAGBUyb6UhSghD93lv/jSk5LdxV/fBg=="
 }
