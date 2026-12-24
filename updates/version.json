@@ -1,9 +1,9 @@
 {
   "app": "PageCommand Pro",
-  "version": "2.76.1",
-  "notes": "Facebook jaisa profile switcher + list audit fixes + Page roles",
-  "package": "update-2.76.1.json",
-  "packageSha256": "75694fa8ead911402266f9889b0dc7f08981be576a5f1223664db7387018bea0",
-  "publishedAt": "2026-12-24T07:46:41.817839+00:00",
-  "signature": "pM5D/9A7gZzS3WvG48lEyPf+Eoh36lK4mBRm5fJVDJ+t2kCdAsVGv0cEiSCvOyXZvDPpxNFOM2yJhOfL6hsKAA=="
+  "version": "2.76.2",
+  "notes": "Login fix: password pehle, OTP next screen (auto-send) sirf jab SMTP set ho; form se confusing code button hata; Owner pending/SMTP se block nahi",
+  "package": "update-2.76.2.json",
+  "packageSha256": "6a356738a89445bf9f4e7a440fa27d0fc1ecf41fc2ebaa0159d2fe650190bfe8",
+  "publishedAt": "2026-12-24T08:21:42.816140+00:00",
+  "signature": "HgSuf5TIhweLQZIirAOZyJK876yqeSAvIzw/pfbeY77r28lKaYi6NnvZK2aljuAwQcvN2Y5UHfVysvkhKMCKDw=="
 }
