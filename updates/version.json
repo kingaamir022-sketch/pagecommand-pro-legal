@@ -1,9 +1,9 @@
 {
   "app": "PageCommand Pro",
-  "version": "2.65.4",
-  "notes": "Banner par social icons: Facebook WhatsApp Channel Group Telegram YouTube, Settings mein link boxes",
-  "package": "update-2.65.4.json",
-  "packageSha256": "e8a6c4e4a7d493b65af7cb5fed3e4c74cbb781fcfcf0b208c78f95a26b332052",
-  "publishedAt": "2026-12-24T04:51:44.048089+00:00",
-  "signature": "tCvytOCn/nl0trtthHbP09OjrF0yiJtdmtHrDk7zot+Q7BgqQbUzWjdS4eIr7KA7rMkphZDAOSwFwCx1emdQDQ=="
+  "version": "2.67.0",
+  "notes": "Familiar layout top bar left nav center cards",
+  "package": "update-2.67.0.json",
+  "packageSha256": "37bbed1ecb13f32bf403b2f37d03de2a2c4767b64fee84c606ca9cf4a3b5cc05",
+  "publishedAt": "2026-12-24T05:35:19.220157+00:00",
+  "signature": "Kvg1Enb/pL7A9p6fQSzQ6lk7SCmVVQp3oBk+ys51Zf2tQCfC+1pIZTy8TECxahpM7qtAprVfWkxH6mEM9pt3BA=="
 }
