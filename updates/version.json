@@ -1,9 +1,9 @@
 {
   "app": "PageCommand Pro",
-  "version": "2.76.5",
-  "notes": "Compact profile/page cards 100% zoom, Add Profile Profiles par, Settings/Help overlap fix SMTP Notifications mein, sidebar/shortcuts normal dashboard ghost overlap fix",
-  "package": "update-2.76.5.json",
-  "packageSha256": "36c7c645478e3493d8ad7634297f47d553c0f1251500af01c8d6527d5e5e14b1",
-  "publishedAt": "2026-12-24T09:56:50.361134+00:00",
-  "signature": "VSPhTWLV+2Ce++veH79LYmKBS6eFAzXuFUDdy0RMtbyFH0QqkIf0bvlgq/g95jJEhQd8oTGLJwCGdZ/uuZf8AA=="
+  "version": "2.76.6",
+  "notes": "Content/Uploading hub, shortcuts/sidebar normal, doubles fix Help/Add Profile/Page Photos hub",
+  "package": "update-2.76.6.json",
+  "packageSha256": "34092e365ac9ea033ae0fe6bff1ebc4b8ee5809fa432c3fda76c1f0b36644376",
+  "publishedAt": "2026-12-24T11:12:27.232218+00:00",
+  "signature": "QISaXlnIyPuAK857VkNZnauoLNVD3nTPQwFyQWKxS+LVw4IPAQ4JAtcu0PnfaTMEHrT2njnYt0iQRdbyXBhqCg=="
 }
