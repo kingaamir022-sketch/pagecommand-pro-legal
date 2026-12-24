@@ -1,9 +1,9 @@
 {
   "app": "PageCommand Pro",
-  "version": "2.65.1",
-  "notes": "Sidebar footer fixed (Owner Panel/Dark-Light/Sign out neeche fixed, sirf menu scroll), vv version typo fix",
-  "package": "update-2.65.1.json",
-  "packageSha256": "075761e1d9c38ddae4a436dc231d1a473c896b903bf4d4d66a1f58cc1d8967b5",
-  "publishedAt": "2026-12-24T03:11:16.578998+00:00",
-  "signature": "Ov9hQWbKI0KpJIhVyRBmEWCWMVIMZpz/cUOurKKgY/HI5EO3Z+LiLsNpbMEKhO+BVHDZEKRkLzt1GkCuZPgiAA=="
+  "version": "2.65.2",
+  "notes": "Sidebar mukammal fixed, sirf main content scroll hota hai",
+  "package": "update-2.65.2.json",
+  "packageSha256": "6010d686f694f764a4a16123acd831b04746add0b91fd32e6244550e884d7ef6",
+  "publishedAt": "2026-12-24T03:39:46.964009+00:00",
+  "signature": "+xDvVJr9HxhMgNs/lwg0VwF2H7lkE9urj/otVQ/xRLchqjxeahy3WGZtKzR8qgIh3xsR/gv1m6fNGqf9LIDzAA=="
 }
