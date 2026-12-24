@@ -1,9 +1,9 @@
 {
   "app": "PageCommand Pro",
-  "version": "2.76.2",
-  "notes": "Login fix: password pehle, OTP next screen (auto-send) sirf jab SMTP set ho; form se confusing code button hata; Owner pending/SMTP se block nahi",
-  "package": "update-2.76.2.json",
-  "packageSha256": "6a356738a89445bf9f4e7a440fa27d0fc1ecf41fc2ebaa0159d2fe650190bfe8",
-  "publishedAt": "2026-12-24T08:21:42.816140+00:00",
-  "signature": "HgSuf5TIhweLQZIirAOZyJK876yqeSAvIzw/pfbeY77r28lKaYi6NnvZK2aljuAwQcvN2Y5UHfVysvkhKMCKDw=="
+  "version": "2.76.3",
+  "notes": "Login click fix: form submit + handlers pehle bind, har failure par visible error",
+  "package": "update-2.76.3.json",
+  "packageSha256": "0c7e03a4c1a3cb0f41b735b5074f92077487b8086d4b1ae5fb3ef16a6986d812",
+  "publishedAt": "2026-12-24T08:49:34.804209+00:00",
+  "signature": "Exj+8MWZMu3ZuqXtANjsksYmpmD/eL2mvzjxJDGfGLCko7dRFshaszsmPNHI8CEIE+aPFBpMqtXk6FGS8B5tDA=="
 }
