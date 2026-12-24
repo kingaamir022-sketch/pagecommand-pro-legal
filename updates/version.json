@@ -1,9 +1,9 @@
 {
   "app": "PageCommand Pro",
-  "version": "2.65.2",
-  "notes": "Sidebar mukammal fixed, sirf main content scroll hota hai",
-  "package": "update-2.65.2.json",
-  "packageSha256": "6010d686f694f764a4a16123acd831b04746add0b91fd32e6244550e884d7ef6",
-  "publishedAt": "2026-12-24T03:39:46.964009+00:00",
-  "signature": "+xDvVJr9HxhMgNs/lwg0VwF2H7lkE9urj/otVQ/xRLchqjxeahy3WGZtKzR8qgIh3xsR/gv1m6fNGqf9LIDzAA=="
+  "version": "2.65.3",
+  "notes": "Welcome banner apna text, naam aur business link; topbar fit",
+  "package": "update-2.65.3.json",
+  "packageSha256": "527cad6be881c13b2dc9885645772413ee9de19dcee9c376968097c4dfac7593",
+  "publishedAt": "2026-12-24T04:43:17.585153+00:00",
+  "signature": "nNqUiow0tTSwa5G7rghYx0YF4g88Luj1fKcYINLoTYj5f5DBCdslDIZPDypdJvsByvNwcAmRfc8QMxPms2PbAg=="
 }
