@@ -1,9 +1,9 @@
 {
   "app": "PageCommand Pro",
-  "version": "2.68.0",
-  "notes": "Deep familiar layout: top bar, left shortcuts with descriptions, centre cards, dashboard right column, phone bottom nav; clearer labels EN + Roman Urdu",
-  "package": "update-2.68.0.json",
-  "packageSha256": "f00e937af51f691d1c09e92bf5f37ebafec007be26ab32b3c124e4a2edd837c9",
-  "publishedAt": "2026-12-24T06:17:39.615640+00:00",
-  "signature": "vYNuQIWdP4WTlnPZ/pLNXVBSgQtsQaTzsBLBBFO+p6ZPD8b/Eu5tFhQlI7ILvDbmwk61rl/sabougo4OQnSOBg=="
+  "version": "2.68.1",
+  "notes": "A-Z design audit all screens",
+  "package": "update-2.68.1.json",
+  "packageSha256": "1a4a12b747e48c7a787e703bca83b9af8f1aff4daba27e0dcb16ca5f5bf2094f",
+  "publishedAt": "2026-12-24T06:27:38.618903+00:00",
+  "signature": "It5q6Ca4PQpZcihOT2cDl7RViZMrntDCl+8awIbcEFgYyMjM075g2UVKH0QnHM+T6+/755KCpd4O5aO9Ft02Aw=="
 }
