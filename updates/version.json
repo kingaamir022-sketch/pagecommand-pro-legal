@@ -1,9 +1,9 @@
 {
   "app": "PageCommand Pro",
-  "version": "2.76.3",
-  "notes": "Login click fix: form submit + handlers pehle bind, har failure par visible error",
-  "package": "update-2.76.3.json",
-  "packageSha256": "0c7e03a4c1a3cb0f41b735b5074f92077487b8086d4b1ae5fb3ef16a6986d812",
-  "publishedAt": "2026-12-24T08:49:34.804209+00:00",
-  "signature": "Exj+8MWZMu3ZuqXtANjsksYmpmD/eL2mvzjxJDGfGLCko7dRFshaszsmPNHI8CEIE+aPFBpMqtXk6FGS8B5tDA=="
+  "version": "2.76.4",
+  "notes": "Normal Facebook size A-Z: compact banner, sidebar labels full clear, shortcuts/search normal, kuch clipped/faded nahi",
+  "package": "update-2.76.4.json",
+  "packageSha256": "9980ccad0f78dde2a20b6b764303f7b8d049c4d78556ea0312dda5b3d805768c",
+  "publishedAt": "2026-12-24T09:30:44.305704+00:00",
+  "signature": "PiemQzIvluXy8jFMfSvl+sxMpivLLQ/yaK+WICnk5dvvyCJq3d3Ojwi3/wKuef2/f1UKa9iWzdCkTmxRUsevCQ=="
 }
