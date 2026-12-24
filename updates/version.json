@@ -1,9 +1,9 @@
 {
   "app": "PageCommand Pro",
-  "version": "2.76.7",
-  "notes": "One-home Sign out/Excel/Settings switcher-only, filled two-tone icons, compact banner, search/top label fix, bell asal count, normal rows, Quick Shortcuts duplicate gone",
-  "package": "update-2.76.7.json",
-  "packageSha256": "a2ee7407ace75711e5c927279b11a0c1660d7cfdda2349053c9e9b1640010507",
-  "publishedAt": "2026-12-24T13:22:45.666902+00:00",
-  "signature": "mvNWwQLC9kIXl7DhRcd8fhzEkgdokvDN9wRqZDlHmK4kjhJ547+HOWFcjkJASCJrzgD+O42eofLGngQzqho4BQ=="
+  "version": "2.76.8",
+  "notes": "Item7 strict one-home: Excel download sirf profile switcher (Pages/Backups contextual buttons gone), Add Profile card sirf switcher (Profiles view se hata), Help text switcher wala",
+  "package": "update-2.76.8.json",
+  "packageSha256": "b25fee810dd1347e8fb1292d6970bc919c899c7905ccc9ea6afd1bc90ebdcafc",
+  "publishedAt": "2026-12-24T16:36:26.364450+00:00",
+  "signature": "SgawQGovpsvM9WCOsSS3jZeZCgoRtrTVbjesft5oCZX62Dtl/trdtf/8SbK5rKR47d1S0oI27dXvhrttTRgnBA=="
 }
