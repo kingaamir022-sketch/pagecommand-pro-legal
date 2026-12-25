@@ -1,9 +1,9 @@
 {
   "app": "PageCommand Pro",
-  "version": "2.76.9",
-  "notes": "Safai: Backup banner switcher wala; Missing/Scan/Change CSV sirf profile switcher mein",
-  "package": "update-2.76.9.json",
-  "packageSha256": "c2970414b36cf1ef7b0e855ff633a560d9048c42da6af586c50e3440dfda6cd4",
-  "publishedAt": "2026-12-24T19:56:04.456852+00:00",
-  "signature": "EzO+uBvqY8qBzN+OwcLb23U2LEHRCdyGbccm2vTwAh2AOfwsIV1SXSHoAGBUyb6UhSghD93lv/jSk5LdxV/fBg=="
+  "version": "2.76.10",
+  "notes": "Promo interval: 3 din option hata, sirf 7/14/30 (max 1/Page/7din), purani 3 wali setting 7 par migrate",
+  "package": "update-2.76.10.json",
+  "packageSha256": "2a4595d875864f578be8aa26fe6c41f7648e73834b0a83c7edad116c5f6d6951",
+  "publishedAt": "2026-12-25T00:49:40.346794+00:00",
+  "signature": "OwIcBsT3WqPP23SeqgFEt1x7cipv4W8i1wJ9Tnbm2ae4WgJgIVB1mfPbo2qq1t4ccCeEAZsi/g/0qd1B3T27Cg=="
 }
