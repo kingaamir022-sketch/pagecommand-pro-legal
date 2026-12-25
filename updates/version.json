@@ -1,13 +1,13 @@
 {
   "app": "PageCommand Pro",
-  "version": "2.76.16",
-  "notes": "Update signature fix: purana app bhi naya update accept kare, clients gate barqarar",
-  "package": "update-2.76.16.json",
-  "packageSha256": "7caa0adf85fe962426c3089a98edbb367a5ac4fcbde45245eea2b02901f81051",
-  "publishedAt": "2026-12-25T05:06:48.493047+00:00",
+  "version": "2.76.17",
+  "notes": "Settings About duplicate shortcut buttons hataye (one-home)",
+  "package": "update-2.76.17.json",
+  "packageSha256": "5eae3ca9e612013dc6fd9a389051d04dce1a4f6e280ea10413cfba2385192c57",
+  "publishedAt": "2026-12-25T07:06:42.113924+00:00",
   "clientVersion": "2.76.10",
   "clientPackage": "update-2.76.10.json",
   "clientPackageSha256": "2a4595d875864f578be8aa26fe6c41f7648e73834b0a83c7edad116c5f6d6951",
-  "signature": "Lo0wkigeSNAAYU3nT+1GUlkvUKCZsv5DnpPvYYTir8grSXB6C+ehnNvCgRJCZIRGfMGbj5nSVPV9lVU4J6bTAg==",
-  "signatureV2": "CsuhFKhXTlIcu3yZJGuN1MkurXBa/dAvvGx8q11skybXhTXISZEhKt16ERKXaoC84taxmv144edyNxAdSYasDw=="
+  "signature": "blgEtNuPICh+k5TrneXcdeunAw0+RAtd4RKOhA0LqZ2dokNiLcEpLfTW+x8jilfMkBGh8XMv7ae1L8l90/96AQ==",
+  "signatureV2": "zxp4c97t4kynx0Oq2eutNHOsC66LSIAxq9tHfmelIWXCkRKWCvYyIx4vL2gcNZuVZ6dBZ0RNduQoS5OsbKUHCQ=="
 }
