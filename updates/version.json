@@ -1,9 +1,12 @@
 {
   "app": "PageCommand Pro",
-  "version": "2.76.10",
-  "notes": "Promo interval: 3 din option hata, sirf 7/14/30 (max 1/Page/7din), purani 3 wali setting 7 par migrate",
-  "package": "update-2.76.10.json",
-  "packageSha256": "2a4595d875864f578be8aa26fe6c41f7648e73834b0a83c7edad116c5f6d6951",
-  "publishedAt": "2026-12-25T00:49:40.346794+00:00",
-  "signature": "OwIcBsT3WqPP23SeqgFEt1x7cipv4W8i1wJ9Tnbm2ae4WgJgIVB1mfPbo2qq1t4ccCeEAZsi/g/0qd1B3T27Cg=="
+  "version": "2.76.15",
+  "notes": "Settings best design: har tab premium section cards, summary status chips, gradient tabs, toggle cards, saaf kv rows/fields/buttons, kuch kata nahi",
+  "package": "update-2.76.15.json",
+  "packageSha256": "f807f0c2f7ac89431e43d5e3511ce06aac6638c439d632a09e4789d3234b00c0",
+  "publishedAt": "2026-12-25T04:50:49.264715+00:00",
+  "clientVersion": "2.76.10",
+  "clientPackage": "update-2.76.10.json",
+  "clientPackageSha256": "2a4595d875864f578be8aa26fe6c41f7648e73834b0a83c7edad116c5f6d6951",
+  "signature": "h2GfnjPX2EF6zqmxheXGN+kaeZ276yutlLf23GJ1V1jL1kxUx6sVxPj6tN7+S9w/kkHXCpc6Y5xb8kc8nPJZCQ=="
 }
