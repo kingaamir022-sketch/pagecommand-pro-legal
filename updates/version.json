@@ -1,13 +1,13 @@
 {
   "app": "PageCommand Pro",
-  "version": "2.76.25",
-  "notes": "Server khud dobara start: supervisor + page auto-reconnect, login language selector upar",
-  "package": "update-2.76.25.json",
-  "packageSha256": "3a92d01902b4b08459445b21d9c807807d4eda52faeeaa4694df26b8f146317b",
-  "publishedAt": "2026-12-26T06:41:37.217263+00:00",
+  "version": "2.76.26",
+  "notes": "Adhoora update permanent fix: full package, delta base check, missing file par update ruk jayega",
+  "package": "update-2.76.26.json",
+  "packageSha256": "d7c0d8572b0abee827f72873705f4a6e6ed2073b6eb9641cdebedb16f1a3e82c",
+  "publishedAt": "2026-12-26T07:11:42.309928+00:00",
   "clientVersion": "2.76.10",
   "clientPackage": "update-2.76.10.json",
   "clientPackageSha256": "2a4595d875864f578be8aa26fe6c41f7648e73834b0a83c7edad116c5f6d6951",
-  "signature": "8/IkivfFeptM5wNJBORM+9L/ysYspyVCiExh9lU6kPdKzmNz01gRZ1Z6O+QQn6H/rOnwbeJ3ewbo5z0UH3GHBw==",
-  "signatureV2": "ilKSfzRR9g0GsAIH04I/pu0/eDFb/8DxewGRVqQjzDwQXdD8qBbijwd9Q2qLnQrLEQe1VhDoaQJt/NZ9YVqeAQ=="
+  "signature": "TReTxRwtXNMvti5/9L9gZpgg504rr3rAXY2WkChccl4X/cdbHfclKMVQCjEsPvntmtTSSE5H2gHLS4sYF/Z0CQ==",
+  "signatureV2": "O6eXWMgAVFXPhNV3zHROWOomPeO2nqt0DQ8aGmEXAhUmIeD6/rsDah0VJHwOgMtI5wiJ/INq1MELeSRjKL/uCA=="
 }
