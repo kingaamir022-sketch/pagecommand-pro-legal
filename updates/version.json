@@ -1,13 +1,13 @@
 {
   "app": "PageCommand Pro",
-  "version": "2.76.19",
-  "notes": "Content/Uploading best design: 6 baray rang-birange cards, asal ginti chip; Page Photos ek hi card mein image upload",
-  "package": "update-2.76.19.json",
-  "packageSha256": "8f737564a19cb38cf478804431e14edd00e65a96292944a4cfee79d394b80135",
-  "publishedAt": "2026-12-25T16:32:18.959849+00:00",
+  "version": "2.76.20",
+  "notes": "Duplicate video skip + agli nayi video; 10 ya kam videos par rozana khabar; har card clickable — Problems card par maslay walay profiles; dev-mode wali purani line theek",
+  "package": "update-2.76.20.json",
+  "packageSha256": "20d4074b03b46a24d17f1ce4a6d0bc84ca43b93d8aff95160ee09d181359c647",
+  "publishedAt": "2026-12-25T17:26:07.406259+00:00",
   "clientVersion": "2.76.10",
   "clientPackage": "update-2.76.10.json",
   "clientPackageSha256": "2a4595d875864f578be8aa26fe6c41f7648e73834b0a83c7edad116c5f6d6951",
-  "signature": "5fFMclkrLMcAKGRqxx93EwAHahZr8UFJcq4Ydtdz/JR2JLoVJ3ObQc50Tr8KVL7Q7apNWZOBYARMfvTxw6bXAA==",
-  "signatureV2": "s3LmjAy5BlJUyb8sMiWtiUITLCeDosh3Y2e3WeuFkEailOmzNczhdEd42ZxGse+aEBdeDsqPWbNF5dZpp2/VDw=="
+  "signature": "jofJCq0a9Jrb6smWkzE4VMkFTft6x5W4pmJ4LEyW/VMtVb5OcFcdgur/TOX9RMPxjwwmO/B28Yq3736ZNauyCw==",
+  "signatureV2": "xHg6sIPONo6ePxZqYXoNmN0GixBUlPGlRBGZgl1u5bwCDMfJVt2E8S2gNpmtNsl/I6Ndgyu8AaGn5n268KlSBg=="
 }
