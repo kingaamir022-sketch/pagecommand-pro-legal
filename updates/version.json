@@ -1,13 +1,13 @@
 {
   "app": "PageCommand Pro",
-  "version": "2.76.20",
-  "notes": "Duplicate video skip + agli nayi video; 10 ya kam videos par rozana khabar; har card clickable — Problems card par maslay walay profiles; dev-mode wali purani line theek",
-  "package": "update-2.76.20.json",
-  "packageSha256": "20d4074b03b46a24d17f1ce4a6d0bc84ca43b93d8aff95160ee09d181359c647",
-  "publishedAt": "2026-12-25T17:26:07.406259+00:00",
+  "version": "2.76.21",
+  "notes": "All languages: 20 zubanein, default English, konay mein language selector login + topbar, RTL support",
+  "package": "update-2.76.21.json",
+  "packageSha256": "013819b0b7d94689bd8208bbed32ce48821fb0f13885e55e57cbe479396ae7bc",
+  "publishedAt": "2026-12-26T03:58:59.905582+00:00",
   "clientVersion": "2.76.10",
   "clientPackage": "update-2.76.10.json",
   "clientPackageSha256": "2a4595d875864f578be8aa26fe6c41f7648e73834b0a83c7edad116c5f6d6951",
-  "signature": "jofJCq0a9Jrb6smWkzE4VMkFTft6x5W4pmJ4LEyW/VMtVb5OcFcdgur/TOX9RMPxjwwmO/B28Yq3736ZNauyCw==",
-  "signatureV2": "xHg6sIPONo6ePxZqYXoNmN0GixBUlPGlRBGZgl1u5bwCDMfJVt2E8S2gNpmtNsl/I6Ndgyu8AaGn5n268KlSBg=="
+  "signature": "YpaiPmZ8WZM+ocX7/bGpCZO24aWrWU0h/SPlYfEgZsLya4XwemxLFrDncOKhKgUpunrjR6lsFsg0ZToaA+CfBg==",
+  "signatureV2": "yPNzTGYlt9MDwsMJo/YVZ1YQBE1WykgqcjK8YO/vNIUUY7FGuJ2ekwa8eMgnQlaq26xtqnuhx3x9fkv3WkdECw=="
 }
