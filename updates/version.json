@@ -1,13 +1,13 @@
 {
   "app": "PageCommand Pro",
-  "version": "2.76.23",
-  "notes": "Page access sach: Page link/ID se check kis kis profile par hai, naam ke saath, scope label, grant rule saaf",
-  "package": "update-2.76.23.json",
-  "packageSha256": "3a77321f28c73803fcd0c18a206f01119b78ffb0c9a2304c61d1da28802ae0e1",
-  "publishedAt": "2026-12-26T05:33:04.633188+00:00",
+  "version": "2.76.24",
+  "notes": "Client-ready: naya install default official update feed par, client copy settings saaf",
+  "package": "update-2.76.24.json",
+  "packageSha256": "33720f77e81f1437601c5897f418ba604f1bb03d4540aac37c31bc83584dff76",
+  "publishedAt": "2026-12-26T05:53:11.220219+00:00",
   "clientVersion": "2.76.10",
   "clientPackage": "update-2.76.10.json",
   "clientPackageSha256": "2a4595d875864f578be8aa26fe6c41f7648e73834b0a83c7edad116c5f6d6951",
-  "signature": "3WStT3Vdt+7kJkLXoKu0Dz3aeqz4D3qpTXF0zzLwttdhEgA9oS8qw4HOOn08Jdn5csyLY7BFryVPb3sIytKLDw==",
-  "signatureV2": "XyBdpnT8J4XzGcPofzPv6CarGcHrLJ3rlfufOycGCP4YgYK6l5GiI6JuNvWahefwP45WKYzE6ZTi1v66mqsDCg=="
+  "signature": "oCevFhHf2tJkiqbifqRLh2w/IAYoxWonvnTSdDpCfl9/Mvd0a5pE6ofa31hRW49XCZVBFLmjJ9zYvi1tHZVdDA==",
+  "signatureV2": "7WSVaJSUJP2CcjZzvl/bm4tW+OuRb4ul5UrNEwvrkYZeaJ0umVJr9ikEAPd/BakOgMX0ArgKQreB0GHHX7amDQ=="
 }
