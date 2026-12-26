@@ -1,16 +1,13 @@
 {
   "app": "PageCommand Pro",
-  "version": "2.76.27",
-  "notes": "Clients screen khubsurat: rang-daar count chips, switch select, Active hamesha top par",
-  "package": "update-2.76.27.json",
-  "packageSha256": "0c91c066809d773358f46755d12534e5b809dd4a55997adaf3bf0f4adf5f63f0",
-  "publishedAt": "2026-12-26T09:23:55.847972+00:00",
+  "version": "2.76.28",
+  "notes": "Update signature fix: owner Gmail list code mein, purani app bhi update le le; Clients screen khubsurat",
+  "package": "update-2.76.28.json",
+  "packageSha256": "f1d66d96a80ca6967fcf2ef892a3652b2c30abb5542dd97b214c11070c626cc7",
+  "publishedAt": "2026-12-26T10:11:11.075746+00:00",
   "clientVersion": "2.76.10",
   "clientPackage": "update-2.76.10.json",
   "clientPackageSha256": "2a4595d875864f578be8aa26fe6c41f7648e73834b0a83c7edad116c5f6d6951",
-  "ownerEmails": [
-    "kingaamir022@gmail.com"
-  ],
-  "signature": "RoTifgAoYB2QU8SxLPutm4gO9te/CbkpLRYkTU7Kj+TisMBwxNEDVRkgp3qCJ6jyJDphkYqPypXUHsd6LHDqAQ==",
-  "signatureV2": "+T+/JsdyPTVR5IoC8fzZM/wjH3OwuClC/WlXVJDDN6tInFlrol8w1RH8cklJCslJWCZ75ydkDa/YVT6HStoUBg=="
+  "signature": "Mhwj/aDzW9BjG3r3a76iCpZEE0PWZiZDvAZ9AmkoRxWrwXAlqbxT5Mp/OgdlXRzhekAOT42Rs2LBYbIU33RkAw==",
+  "signatureV2": "tE+ilBu5mib8jV64rxkXKywfr9ak72sETOkZZCFPoHIgsXnCWoB8F5ZNo7yt+PJ0rYZ659vO1iZsYzuiQwp3DA=="
 }
