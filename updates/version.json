@@ -1,13 +1,13 @@
 {
   "app": "PageCommand Pro",
-  "version": "2.76.21",
-  "notes": "All languages: 20 zubanein, default English, konay mein language selector login + topbar, RTL support",
-  "package": "update-2.76.21.json",
-  "packageSha256": "013819b0b7d94689bd8208bbed32ce48821fb0f13885e55e57cbe479396ae7bc",
-  "publishedAt": "2026-12-26T03:58:59.905582+00:00",
+  "version": "2.76.22",
+  "notes": "Manual groups/channels: joined groups list, share record, 10 din pending par rozana leave khabar, approve wala group kabhi-na-chhodo",
+  "package": "update-2.76.22.json",
+  "packageSha256": "348042392a0415db46fa466431fc069392fb2e3bd26b89a094871786328007c8",
+  "publishedAt": "2026-12-26T04:19:15.632599+00:00",
   "clientVersion": "2.76.10",
   "clientPackage": "update-2.76.10.json",
   "clientPackageSha256": "2a4595d875864f578be8aa26fe6c41f7648e73834b0a83c7edad116c5f6d6951",
-  "signature": "YpaiPmZ8WZM+ocX7/bGpCZO24aWrWU0h/SPlYfEgZsLya4XwemxLFrDncOKhKgUpunrjR6lsFsg0ZToaA+CfBg==",
-  "signatureV2": "yPNzTGYlt9MDwsMJo/YVZ1YQBE1WykgqcjK8YO/vNIUUY7FGuJ2ekwa8eMgnQlaq26xtqnuhx3x9fkv3WkdECw=="
+  "signature": "LET0u5PWWq0AswLKJkBivjdCwgwMdrRhVFNvLINEUeQ2Ko00zpfa6msgU2gU0s72ovBohedbAsi3u/xF0SP3CQ==",
+  "signatureV2": "ZvAMDc9TEb5X1Xi79qHIJT6OLvIcrSk807tTH1xzFgzILtmfwVpSoYtuZlG2rtpUWgEQIGoLIJatnTC0YivqBw=="
 }
