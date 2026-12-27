@@ -1,13 +1,13 @@
 {
   "app": "PageCommand Pro",
-  "version": "2.76.30",
-  "notes": "Full-scroll check fixes: chrome dead clicks, speed, tables, gintee scope",
-  "package": "update-2.76.30.json",
-  "packageSha256": "3bbd1734ae48b65835438e27e7f2d7b15e43d02c024a40756d496e1a5551eab1",
-  "publishedAt": "2026-12-26T17:43:02.201100+00:00",
+  "version": "2.76.31",
+  "notes": "v2.76.31 recheck fixes: Settings har rasta, dead clicks cache jad fix, kata text, purana text sach, tables/chips saaf",
+  "package": "update-2.76.31.json",
+  "packageSha256": "e9b57c498c5e028ee63e3b9899d18bf3cb58c619226de3c6380e0c30a61953c9",
+  "publishedAt": "2026-12-27T13:32:41.364428+00:00",
   "clientVersion": "2.76.10",
   "clientPackage": "update-2.76.10.json",
   "clientPackageSha256": "2a4595d875864f578be8aa26fe6c41f7648e73834b0a83c7edad116c5f6d6951",
-  "signature": "rBnwjgfo86w+dTZ8sQKDAfbKASm/yZTPU5jqqHpYbvxufQFJ5oFfGB8KqOSwxvrRvx9522XYFExcXA6SEgtvBg==",
-  "signatureV2": "qbwzqT78sJ8CwHDlCJTicWmGzH9KzyvN0axO57ISKs44cj+MLMT9sSHm59qk4HNYiKCJHAQdqjFowBtWEhvACw=="
+  "signature": "AQGA2hNmhUHtJk5Df/kDAoekuYYAUXGdIml4GilJZinRN/0XC9RW/WG6HwKpaaXXsUPvUoOwPRpAWyEe8lv8CQ==",
+  "signatureV2": "Uw2B/Bnf/h8COBETL4ibdRjUmb87iaMO7DebF7hg2fNEVyYwGsS3akx4zvjmqIlV1FBspSdhLGBHszLWbgo4Cg=="
 }
