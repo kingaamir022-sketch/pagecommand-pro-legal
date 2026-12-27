@@ -1,13 +1,13 @@
 {
   "app": "PageCommand Pro",
-  "version": "2.76.29",
-  "notes": "A-Z fixes + khubsurat + font tartib poori app",
-  "package": "update-2.76.29.json",
-  "packageSha256": "3dc53daaa32602668530cf8fabaa9d4fa7c76d3e94c3900ac4818eaf3ef118d7",
-  "publishedAt": "2026-12-26T11:45:34.004582+00:00",
+  "version": "2.76.30",
+  "notes": "Full-scroll check fixes: chrome dead clicks, speed, tables, gintee scope",
+  "package": "update-2.76.30.json",
+  "packageSha256": "3bbd1734ae48b65835438e27e7f2d7b15e43d02c024a40756d496e1a5551eab1",
+  "publishedAt": "2026-12-26T17:43:02.201100+00:00",
   "clientVersion": "2.76.10",
   "clientPackage": "update-2.76.10.json",
   "clientPackageSha256": "2a4595d875864f578be8aa26fe6c41f7648e73834b0a83c7edad116c5f6d6951",
-  "signature": "h3860EvtbwAcV53su1bLV2S0EQbF5mJFQm2AaPWtsSQxqQpgtmZajzPLaoLyvUVOFUxBwvr7xrTIud1p5TfNCQ==",
-  "signatureV2": "13kh9XCOmY+xduVv7KBQMmjc+50WR3OipY2l2Manh2GxXvOEbhyHRK+DkLMQuDactn3ChUEOflYEukTY7BwBBg=="
+  "signature": "rBnwjgfo86w+dTZ8sQKDAfbKASm/yZTPU5jqqHpYbvxufQFJ5oFfGB8KqOSwxvrRvx9522XYFExcXA6SEgtvBg==",
+  "signatureV2": "qbwzqT78sJ8CwHDlCJTicWmGzH9KzyvN0axO57ISKs44cj+MLMT9sSHm59qk4HNYiKCJHAQdqjFowBtWEhvACw=="
 }
