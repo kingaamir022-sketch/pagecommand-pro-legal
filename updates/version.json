@@ -1,13 +1,13 @@
 {
   "app": "PageCommand Pro",
-  "version": "2.76.33",
-  "notes": "v2.76.33 same to same Facebook design poori app + v2.76.32 ke 14 fix",
-  "package": "update-2.76.33.json",
-  "packageSha256": "c5c437c73d75a72a0f3e9db5901ba2916de28ceb3e3ff5cf344878fca4c563f6",
-  "publishedAt": "2026-12-27T16:00:00.343141+00:00",
+  "version": "2.76.34",
+  "notes": "v2.76.34: Settings tabs/Inbox/Share/theme dead clicks jad fix, Facebook safed hero + halke grey table headers + bhare icons, kata naam/email/role poora, Owner Panel saaf counts, search navigate par saaf, tables panel andar fit, duplicate views lifetime period. Client gate 2.76.10.",
+  "package": "update-2.76.34.json",
+  "packageSha256": "4fe69be25409ac97585125c553fd3ab3bde8366b8f3e8a9eaf293e0ed7da9f1c",
+  "publishedAt": "2026-12-27T17:44:31.805980+00:00",
   "clientVersion": "2.76.10",
   "clientPackage": "update-2.76.10.json",
   "clientPackageSha256": "2a4595d875864f578be8aa26fe6c41f7648e73834b0a83c7edad116c5f6d6951",
-  "signature": "Mw84D9gF4VAN9UsGRd/qnZlQ0gu399gf+7YW9CKgjG58px8lAHwpOgcv/wbkr0Txon+LjP0KnoSUFwjPMzLgCg==",
-  "signatureV2": "Wz11C/yh/2cTKYtYbmDjKYF0bJZpAt0CIK4xuJ2cWaojNRr3K+pGtfC20d23J/bWwBEt7Xjeag+VWocXREyxCA=="
+  "signature": "LB86IaQ9or7JYpeyznIjSpuCf0rF3HuQ+TgH7S8KTWVWL6Q7kWvw1PuJ7MaRlhxChZiWL5FuMIi7qXgMhulfAg==",
+  "signatureV2": "V1UT2JbObEthjpmcIVFEEhQQLZqnITPnLZDpQNJBQ9cgPUub/lD+tC6eEYGDdU5hyfNka6dTrf9oyQnOCWYDBg=="
 }
