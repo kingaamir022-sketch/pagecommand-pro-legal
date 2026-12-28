@@ -1,13 +1,13 @@
 {
   "app": "PageCommand Pro",
-  "version": "2.76.34",
-  "notes": "v2.76.34: Settings tabs/Inbox/Share/theme dead clicks jad fix, Facebook safed hero + halke grey table headers + bhare icons, kata naam/email/role poora, Owner Panel saaf counts, search navigate par saaf, tables panel andar fit, duplicate views lifetime period. Client gate 2.76.10.",
-  "package": "update-2.76.34.json",
-  "packageSha256": "4fe69be25409ac97585125c553fd3ab3bde8366b8f3e8a9eaf293e0ed7da9f1c",
-  "publishedAt": "2026-12-27T17:44:31.805980+00:00",
+  "version": "2.76.35",
+  "notes": "v2.76.35: dead clicks jad fix (purana frontend khule tab mein nahi chal sakta, version milan par fresh reload), login logo bhara, Dark/Light saaf, bhare icons, halke grey table headers, tables panel andar fit rows normal, role dropdown/sidebar lines/search poora, Scan History dash, Upload Total asal gintee. Client gate 2.76.10.",
+  "package": "update-2.76.35.json",
+  "packageSha256": "d543afced5e3ce0b8a87b6e702851cf8dff4b01289b04e0bfb2f4efb022b20e6",
+  "publishedAt": "2026-12-27T20:34:00.644085+00:00",
   "clientVersion": "2.76.10",
   "clientPackage": "update-2.76.10.json",
   "clientPackageSha256": "2a4595d875864f578be8aa26fe6c41f7648e73834b0a83c7edad116c5f6d6951",
-  "signature": "LB86IaQ9or7JYpeyznIjSpuCf0rF3HuQ+TgH7S8KTWVWL6Q7kWvw1PuJ7MaRlhxChZiWL5FuMIi7qXgMhulfAg==",
-  "signatureV2": "V1UT2JbObEthjpmcIVFEEhQQLZqnITPnLZDpQNJBQ9cgPUub/lD+tC6eEYGDdU5hyfNka6dTrf9oyQnOCWYDBg=="
+  "signature": "JTKsfkC+VVqvxvP6igsKqrsShTrcS+VCkpUrPI/U/4oR5NRfzn1JZsfaamUoxNqI8GtvINGltX69dd2K6dTTAw==",
+  "signatureV2": "2GrKHBLJQvHPTXdmEd0/ucQ67m89+lADa8giMNA7JxuJNXvQhe6x7xeFsX6AUIbiRulq0d7TsoCQGDhg5kclCQ=="
 }
