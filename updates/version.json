@@ -1,13 +1,13 @@
 {
   "app": "PageCommand Pro",
-  "version": "2.76.35",
-  "notes": "v2.76.35: dead clicks jad fix (purana frontend khule tab mein nahi chal sakta, version milan par fresh reload), login logo bhara, Dark/Light saaf, bhare icons, halke grey table headers, tables panel andar fit rows normal, role dropdown/sidebar lines/search poora, Scan History dash, Upload Total asal gintee. Client gate 2.76.10.",
-  "package": "update-2.76.35.json",
-  "packageSha256": "d543afced5e3ce0b8a87b6e702851cf8dff4b01289b04e0bfb2f4efb022b20e6",
-  "publishedAt": "2026-12-27T20:34:00.644085+00:00",
+  "version": "2.76.36",
+  "notes": "v2.76.36 Round-2 PC fixes: Users table, sidebar stable clicks, search, Clients, bell, Inbox, tables, duplicate views wajah/thumbnail, kata dropdowns, Compare asal numbers, session slide",
+  "package": "update-2.76.36.json",
+  "packageSha256": "7da7e41919dc46075a4ff90c1a14407dcea0e73177f76d63a60cee9d960478d1",
+  "publishedAt": "2026-12-28T17:33:57.738346+00:00",
   "clientVersion": "2.76.10",
   "clientPackage": "update-2.76.10.json",
   "clientPackageSha256": "2a4595d875864f578be8aa26fe6c41f7648e73834b0a83c7edad116c5f6d6951",
-  "signature": "JTKsfkC+VVqvxvP6igsKqrsShTrcS+VCkpUrPI/U/4oR5NRfzn1JZsfaamUoxNqI8GtvINGltX69dd2K6dTTAw==",
-  "signatureV2": "2GrKHBLJQvHPTXdmEd0/ucQ67m89+lADa8giMNA7JxuJNXvQhe6x7xeFsX6AUIbiRulq0d7TsoCQGDhg5kclCQ=="
+  "signature": "sjvPtZM8BFrloattuWZl9HHvNQw4cLT+xA2glcjSJpMAEukp0FBu3Ogjt/UdUCvSaep07ILBRRrEputz8VIaCw==",
+  "signatureV2": "6GM4Jc3vKLzma2PKwLwxNUqng4K3bOIDyGXgwfDYLjDbUaPQlByOiuXEFkRX86JaBoOO8eGvBQ7CzBnrnlb+Aw=="
 }
