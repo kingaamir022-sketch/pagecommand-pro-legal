@@ -62,8 +62,8 @@
     <li>Disconnect a profile or delete Pages, profiles and the app’s data folder directly inside the app / on their own computer — this permanently removes the locally stored data.</li>
     <li>Remove the app’s access entirely in Facebook: <i>Settings → Business integrations / Apps and websites</i> → “PageCommand Pro Manager” → Remove. This revokes all tokens immediately.</li>
     <li>Disconnect a profile in the app to delete its stored token and scan
-    data. Deleting the app's local data folder removes all locally stored business
-    and Page access data.</li>
+    data. Deleting the app's local data folder removes all locally stored business,
+    Page access, comment and message data.</li>
     <li>Request deletion of any data held about them in connection with this app by emailing
     <a href="mailto:aalisrajpoot@gmail.com">aalisrajpoot@gmail.com</a> with the subject
     “Data deletion request”. Requests are actioned within 30 days and confirmed by reply.</li>
@@ -83,22 +83,33 @@
   sent to our servers. The app has no central server holding your Page
   data; the only hosted component is the optional connect relay below.</p>
 
-  <h2>6. Connect relay</h2>
+  <h2>6. Page comments and Messenger inbox (pages_manage_engagement, pages_messaging)</h2>
+  <p>When you grant these permissions, PageCommand Pro reads recent comments
+  on your Page posts and Messenger conversations sent to your Page, and —
+  only when you explicitly type and confirm — posts a reply, hides or
+  deletes a comment, or sends a Messenger reply as your Page. Replies are
+  typed by a human administrator; the app sends no bulk or automated
+  messages. Comment and message content is shown in the app to the signed-in
+  administrator and is not sold or shared; it is fetched from Meta when you
+  open the screen and kept only in the app's local database on your computer
+  where needed for display.</p>
+
+  <h2>7. Connect relay</h2>
   <p>If you use a Connect Link from another device or browser, the Facebook
   login result passes through a relay worker we operate on Cloudflare. The
   access token is encrypted to your app's one-time key before storage, only
   ciphertext is held, it expires within 15 minutes, and it is deleted on
   first claim. The relay cannot read your token and stores no Page data.</p>
 
-  <h2>7. Children</h2>
+  <h2>8. Children</h2>
   <p>The app is a business tool for Page administrators and is not directed at children
   under 13. It does not knowingly collect data about children.</p>
 
-  <h2>8. Changes to this policy</h2>
+  <h2>9. Changes to this policy</h2>
   <p>If this policy changes, the updated version will be published at this same address
   with a new effective date.</p>
 
-  <h2>9. Contact</h2>
+  <h2>10. Contact</h2>
   <p>Questions about this policy or about data deletion:
   <a href="mailto:aalisrajpoot@gmail.com">aalisrajpoot@gmail.com</a></p>
 </main>
