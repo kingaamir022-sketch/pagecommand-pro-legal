@@ -1,13 +1,13 @@
 {
   "app": "PageCommand Pro",
-  "version": "2.76.42",
-  "notes": "v2.76.42 locked item 30: update feed cache-bust + no-store (purana CDN manifest latest galat kehta tha), search scope bug + typing/focus delegated, Settings tabs pakke",
-  "package": "update-2.76.42.json",
-  "packageSha256": "98f3769ee7276062b9a40d8e6a4fc721842edaf452cb5a2c11b3a1585ef70aa3",
-  "publishedAt": "2026-12-29T03:10:31.242039+00:00",
+  "version": "2.76.43",
+  "notes": "v2.76.43 locked item 31: sidebar Concept B Premium Dark (gehra navy sidebar Light/Dark dono mein, active neeli patti, naam/Owner/email alag line), sirf sidebar baqi app waisi hi",
+  "package": "update-2.76.43.json",
+  "packageSha256": "241ae0352347ca82fc55b4023635d53d8305818924e7b9463d35235a039c8e4a",
+  "publishedAt": "2026-12-29T15:37:31.947538+00:00",
   "clientVersion": "2.76.10",
   "clientPackage": "update-2.76.10.json",
   "clientPackageSha256": "2a4595d875864f578be8aa26fe6c41f7648e73834b0a83c7edad116c5f6d6951",
-  "signature": "8L4DeeJljxQ6Cgw3C87SYCCb2CEVr5d48XCebo/Dpg5Rd3UWGtAZcw8WxrZOFwUwetQl3F+yPkcoNIWZ2nCyCg==",
-  "signatureV2": "zRbpZWnDl/3t3uq5x1MaUS2ylNIKxOQ3yb1por1MKLJEgWcBk7rtF3rj4gHZ81cqiGXbuyzXixbyT6D5aG2jCQ=="
+  "signature": "H+U7w4WaspOVrV40ElnhqTj/HsPHVgIhI1G7/gQ/X1/OOYa0CryTh3KdDbX7cHiwF+QCTU9InZpxUSJvpzSGCg==",
+  "signatureV2": "6CVLeQrRUGmUlSoJKWvMMfVhS0cuyrUjbAM9zmsNXhHTD6+fWmAd4JSlDImPuvdKwUwl7j/JxmMJ2ZtP0GGEBA=="
 }
