@@ -1,13 +1,13 @@
 {
   "app": "PageCommand Pro",
-  "version": "2.76.39",
-  "notes": "v2.76.39 locked item 27: profiles aur Pages ki tasveerein wapas — scan par tasveer ke asal bytes app mein mehfooz, Facebook link expire ho bhi jaye tasveer rehti hai, Instagram tasveer bhi, na mile to initials",
-  "package": "update-2.76.39.json",
-  "packageSha256": "3112c155389fd91e51c5ab31f11c52809443f327bd514093095a36bdb52e0cd8",
-  "publishedAt": "2026-12-29T00:32:23.278397+00:00",
+  "version": "2.76.40",
+  "notes": "v2.76.40 locked item 28: KI/KG avatar camera badge click se naam/photo editor, save par Welcome/sidebar/topbar/profile menu foran update, remove par initials",
+  "package": "update-2.76.40.json",
+  "packageSha256": "fa753ebc53f1e34fc6b6454cb4353b12b72f2345b8d350ed8dd19b7678695c11",
+  "publishedAt": "2026-12-29T01:19:49.981880+00:00",
   "clientVersion": "2.76.10",
   "clientPackage": "update-2.76.10.json",
   "clientPackageSha256": "2a4595d875864f578be8aa26fe6c41f7648e73834b0a83c7edad116c5f6d6951",
-  "signature": "3uUCz5eEFo7psLP+CuV/gy0moYOPVvrdAK0Wi3TmdPGYssjLyHIypw9SRtJxnr3brQjK8MZWoeLeHqKqzDT9DA==",
-  "signatureV2": "Pog1S4WrtXZwHs9K0IO8WJpzFxjCVsnYQGREvlbpSJDLs+dgjlR2sQXStipA90MJ6d4uySBh9X+GlKPlrxidAQ=="
+  "signature": "YCBDNWTQdR1AGnXwgnb3wVCF73sXrTh6rPacIZRUzTV3m7h4HMU2G1MYllsMY8jJZtOaTzwk7TylWf1gSb5cCg==",
+  "signatureV2": "sEw5vGEzqgG6ZnZtK+2sjOFxrrHcD5A2DDxMVp0QaC4yjbiW9xfPs8eIXhSJIMqHnBxA1SSvOtKlJVsoiW4rDg=="
 }
