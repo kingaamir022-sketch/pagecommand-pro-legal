@@ -1,13 +1,13 @@
 {
   "app": "PageCommand Pro",
-  "version": "2.76.38",
-  "notes": "v2.76.38 locked item 26: Welcome Back naam khud badlein (pencil editor, Settings mein bhi), apni profile tasveer KI/KG initials ki jagah sidebar/topbar/menu sab jagah, naam+tasveer save update ke baad bhi wahi, hatane par initials wapas",
-  "package": "update-2.76.38.json",
-  "packageSha256": "06351c011c52fd47758fa4a682ba883c5136fe9ab2827ba2ee4a09667be756cd",
-  "publishedAt": "2026-12-29T00:12:39.082582+00:00",
+  "version": "2.76.39",
+  "notes": "v2.76.39 locked item 27: profiles aur Pages ki tasveerein wapas — scan par tasveer ke asal bytes app mein mehfooz, Facebook link expire ho bhi jaye tasveer rehti hai, Instagram tasveer bhi, na mile to initials",
+  "package": "update-2.76.39.json",
+  "packageSha256": "3112c155389fd91e51c5ab31f11c52809443f327bd514093095a36bdb52e0cd8",
+  "publishedAt": "2026-12-29T00:32:23.278397+00:00",
   "clientVersion": "2.76.10",
   "clientPackage": "update-2.76.10.json",
   "clientPackageSha256": "2a4595d875864f578be8aa26fe6c41f7648e73834b0a83c7edad116c5f6d6951",
-  "signature": "i977tkIgV5HP5XbPm8n3ed4IK4KGB5rfpXnV+7J5nUt1j6X0R46Yy/NMpV8WJFo5TJvi/1JKSxWUz4S8G2ckDQ==",
-  "signatureV2": "3NXu/qYOHv/9A6CgyIv+LqxlH8vSxHWs2FJ2iX6Wv+OSTVt4k+mp4zlZkJDvSmPY3aWtfo6OLvPdCOfsvVzTDg=="
+  "signature": "3uUCz5eEFo7psLP+CuV/gy0moYOPVvrdAK0Wi3TmdPGYssjLyHIypw9SRtJxnr3brQjK8MZWoeLeHqKqzDT9DA==",
+  "signatureV2": "Pog1S4WrtXZwHs9K0IO8WJpzFxjCVsnYQGREvlbpSJDLs+dgjlR2sQXStipA90MJ6d4uySBh9X+GlKPlrxidAQ=="
 }
