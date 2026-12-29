@@ -18,7 +18,7 @@
 <body>
 <main>
   <h1>Privacy Policy — PageCommand Pro</h1>
-  <p class="muted">Effective date: 6 November 2026 · Meta app name: “PageCommand Pro Manager”</p>
+  <p class="muted">Effective date: 28 December 2026 · Meta app name: “PageCommand Pro Manager”</p>
 
   <p>PageCommand Pro is a Page management tool that helps a Facebook Page administrator
   inventory, monitor and maintain the Pages they administer. The software runs on the
@@ -61,20 +61,44 @@
   <ul>
     <li>Disconnect a profile or delete Pages, profiles and the app’s data folder directly inside the app / on their own computer — this permanently removes the locally stored data.</li>
     <li>Remove the app’s access entirely in Facebook: <i>Settings → Business integrations / Apps and websites</i> → “PageCommand Pro Manager” → Remove. This revokes all tokens immediately.</li>
+    <li>Disconnect a profile in the app to delete its stored token and scan
+    data. Deleting the app's local data folder removes all locally stored business
+    and Page access data.</li>
     <li>Request deletion of any data held about them in connection with this app by emailing
     <a href="mailto:aalisrajpoot@gmail.com">aalisrajpoot@gmail.com</a> with the subject
     “Data deletion request”. Requests are actioned within 30 days and confirmed by reply.</li>
   </ul>
 
-  <h2>5. Children</h2>
+  <h2>5. Business portfolio and Page access data (business_management)</h2>
+  <p>When you grant the business_management permission, PageCommand Pro
+  reads your business portfolio name and ID, the list of people who have
+  access to your Pages and their roles, and which portfolio owns or holds
+  each Page. This is used only to show you the true access list for your
+  Pages, warn you when a Page depends on a single profile, and — only when
+  you explicitly confirm — grant or revoke a person's access to a Page in
+  your own portfolio. Every grant and revoke is recorded in the app's local
+  audit log.</p>
+  <p>This data is stored locally on your own computer, in the app's local
+  database on that computer (access tokens are encrypted at rest). It is never sold, shared with advertisers, or
+  sent to our servers. The app has no central server holding your Page
+  data; the only hosted component is the optional connect relay below.</p>
+
+  <h2>6. Connect relay</h2>
+  <p>If you use a Connect Link from another device or browser, the Facebook
+  login result passes through a relay worker we operate on Cloudflare. The
+  access token is encrypted to your app's one-time key before storage, only
+  ciphertext is held, it expires within 15 minutes, and it is deleted on
+  first claim. The relay cannot read your token and stores no Page data.</p>
+
+  <h2>7. Children</h2>
   <p>The app is a business tool for Page administrators and is not directed at children
   under 13. It does not knowingly collect data about children.</p>
 
-  <h2>6. Changes to this policy</h2>
+  <h2>8. Changes to this policy</h2>
   <p>If this policy changes, the updated version will be published at this same address
   with a new effective date.</p>
 
-  <h2>7. Contact</h2>
+  <h2>9. Contact</h2>
   <p>Questions about this policy or about data deletion:
   <a href="mailto:aalisrajpoot@gmail.com">aalisrajpoot@gmail.com</a></p>
 </main>
