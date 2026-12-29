@@ -1,13 +1,13 @@
 {
   "app": "PageCommand Pro",
-  "version": "2.76.43",
-  "notes": "v2.76.43 locked item 31: sidebar Concept B Premium Dark (gehra navy sidebar Light/Dark dono mein, active neeli patti, naam/Owner/email alag line), sirf sidebar baqi app waisi hi",
-  "package": "update-2.76.43.json",
-  "packageSha256": "241ae0352347ca82fc55b4023635d53d8305818924e7b9463d35235a039c8e4a",
-  "publishedAt": "2026-12-29T15:37:31.947538+00:00",
+  "version": "2.76.44",
+  "notes": "v2.76.44 locked item 32: complete recheck sab problems fix — dead clicks jad (purana frontend atka nahi), Settings/search/theme/bell/plus/profile/editor/Inbox/Share Manual pakka, test mark upar + access halat, filter/wajah/chip saaf",
+  "package": "update-2.76.44.json",
+  "packageSha256": "7ed33686b0f311a5d2d6a7355a54d1f0d6d2f0fe2b29f9a79c97ffbd8b254617",
+  "publishedAt": "2026-12-29T17:07:11.704578+00:00",
   "clientVersion": "2.76.10",
   "clientPackage": "update-2.76.10.json",
   "clientPackageSha256": "2a4595d875864f578be8aa26fe6c41f7648e73834b0a83c7edad116c5f6d6951",
-  "signature": "H+U7w4WaspOVrV40ElnhqTj/HsPHVgIhI1G7/gQ/X1/OOYa0CryTh3KdDbX7cHiwF+QCTU9InZpxUSJvpzSGCg==",
-  "signatureV2": "6CVLeQrRUGmUlSoJKWvMMfVhS0cuyrUjbAM9zmsNXhHTD6+fWmAd4JSlDImPuvdKwUwl7j/JxmMJ2ZtP0GGEBA=="
+  "signature": "e5s0lXL/ekCDFGdK+OsSA+3VR8CnpRp5TtHUhjPwuu7WHHGWL7c9LxmtHTKn0eiFPVijSB2go6zGimNba/gvCA==",
+  "signatureV2": "vWi2l2ESpOF3w3CjH8AagRmq95vgugDJc9ZO7MLPLfx/PztJVYT429LMNu6qS0RZQn2LGQ5AYUcFb4ragP9ABA=="
 }
