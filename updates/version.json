@@ -1,13 +1,13 @@
 {
   "app": "PageCommand Pro",
-  "version": "2.76.46",
-  "notes": "v2.76.46 locked item 34: PC design check fixes click search table banner",
-  "package": "update-2.76.46.json",
-  "packageSha256": "5f999467efa93b86fb4804bb1f8b347f1501fcef9ddb2afcac1fa1703edd2c63",
-  "publishedAt": "2026-12-30T01:52:46.596196+00:00",
+  "version": "2.76.47",
+  "notes": "PC check reh 15 fixes: notification detail, Customize Shortcuts head mein, change chip saaf labels, Settings/Share tab hit 44",
+  "package": "update-2.76.47.json",
+  "packageSha256": "c61bdf611a8441e36a36e3d37af8af0988938f0c82727bcc131a63f047b6b7eb",
+  "publishedAt": "2026-12-30T02:44:18.310211+00:00",
   "clientVersion": "2.76.10",
   "clientPackage": "update-2.76.10.json",
   "clientPackageSha256": "2a4595d875864f578be8aa26fe6c41f7648e73834b0a83c7edad116c5f6d6951",
-  "signature": "a568gdGJwYHV3pZK6Fi7I1qzolrlfhaZ3ciLD8gxUIexouZJcxYo0qAgKEPwwGztIuVQqyKVfSEBFArALV3yBQ==",
-  "signatureV2": "2DEXReu3M4cBc5e9TaIsfP1389EdEQTi3NRb2iC1dserO+aIyWRpV6h37kkv5TheU5M9x+eEYGVlhQoCblhVAg=="
+  "signature": "/iXqDBE+sE4yxVf6TJR8PPr6/lEKOc5ng0WEFt6B+bdl8eTk7buWwDJbrN//jDy5SIqUogBGdQrA6SpFT7c9Aw==",
+  "signatureV2": "sH7eob6ie5n+FObJBNU8JtIe2cb//7lhdN82+PmMuPndsTBTVTc3Brwc/ar+m6vToL6hZPccU71occ+zZOg3Cg=="
 }
