@@ -1,13 +1,13 @@
 {
   "app": "PageCommand Pro",
-  "version": "2.76.44",
-  "notes": "v2.76.44 locked item 32: complete recheck sab problems fix — dead clicks jad (purana frontend atka nahi), Settings/search/theme/bell/plus/profile/editor/Inbox/Share Manual pakka, test mark upar + access halat, filter/wajah/chip saaf",
-  "package": "update-2.76.44.json",
-  "packageSha256": "7ed33686b0f311a5d2d6a7355a54d1f0d6d2f0fe2b29f9a79c97ffbd8b254617",
-  "publishedAt": "2026-12-29T17:07:11.704578+00:00",
+  "version": "2.76.45",
+  "notes": "v2.76.45 locked item 33: poori app best professional design — login/topbar/dashboard/cards/tables/tabs/modal/dropdown/empty, sidebar Premium Dark waisa hi, Light/Dark dono premium, function waisa hi",
+  "package": "update-2.76.45.json",
+  "packageSha256": "fd05b8fa5440e7d513b5782e3b676c91f625c8184aacec3f02612b8d485e1198",
+  "publishedAt": "2026-12-29T19:17:38.564549+00:00",
   "clientVersion": "2.76.10",
   "clientPackage": "update-2.76.10.json",
   "clientPackageSha256": "2a4595d875864f578be8aa26fe6c41f7648e73834b0a83c7edad116c5f6d6951",
-  "signature": "e5s0lXL/ekCDFGdK+OsSA+3VR8CnpRp5TtHUhjPwuu7WHHGWL7c9LxmtHTKn0eiFPVijSB2go6zGimNba/gvCA==",
-  "signatureV2": "vWi2l2ESpOF3w3CjH8AagRmq95vgugDJc9ZO7MLPLfx/PztJVYT429LMNu6qS0RZQn2LGQ5AYUcFb4ragP9ABA=="
+  "signature": "6ifU9dqShiIb4h1Gq0yRrbs8XCKdTHGvKA418qoP5k1QVXe5dqxq/2+WkIJzpSL+g5PuqHGQvHe9wNnB1U+qAw==",
+  "signatureV2": "VUEdCykjCIthydJoG5//VUzy4t/mTqVXeSjt6yApdXg5hI4oGmGRild+CpYmEqpOVeSNPn6rPdMkar/91GX1DA=="
 }
