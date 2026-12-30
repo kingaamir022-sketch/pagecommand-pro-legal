@@ -1,13 +1,13 @@
 {
   "app": "PageCommand Pro",
-  "version": "2.76.45",
-  "notes": "v2.76.45 locked item 33: poori app best professional design — login/topbar/dashboard/cards/tables/tabs/modal/dropdown/empty, sidebar Premium Dark waisa hi, Light/Dark dono premium, function waisa hi",
-  "package": "update-2.76.45.json",
-  "packageSha256": "fd05b8fa5440e7d513b5782e3b676c91f625c8184aacec3f02612b8d485e1198",
-  "publishedAt": "2026-12-29T19:17:38.564549+00:00",
+  "version": "2.76.46",
+  "notes": "v2.76.46 locked item 34: PC design check fixes click search table banner",
+  "package": "update-2.76.46.json",
+  "packageSha256": "5f999467efa93b86fb4804bb1f8b347f1501fcef9ddb2afcac1fa1703edd2c63",
+  "publishedAt": "2026-12-30T01:52:46.596196+00:00",
   "clientVersion": "2.76.10",
   "clientPackage": "update-2.76.10.json",
   "clientPackageSha256": "2a4595d875864f578be8aa26fe6c41f7648e73834b0a83c7edad116c5f6d6951",
-  "signature": "6ifU9dqShiIb4h1Gq0yRrbs8XCKdTHGvKA418qoP5k1QVXe5dqxq/2+WkIJzpSL+g5PuqHGQvHe9wNnB1U+qAw==",
-  "signatureV2": "VUEdCykjCIthydJoG5//VUzy4t/mTqVXeSjt6yApdXg5hI4oGmGRild+CpYmEqpOVeSNPn6rPdMkar/91GX1DA=="
+  "signature": "a568gdGJwYHV3pZK6Fi7I1qzolrlfhaZ3ciLD8gxUIexouZJcxYo0qAgKEPwwGztIuVQqyKVfSEBFArALV3yBQ==",
+  "signatureV2": "2DEXReu3M4cBc5e9TaIsfP1389EdEQTi3NRb2iC1dserO+aIyWRpV6h37kkv5TheU5M9x+eEYGVlhQoCblhVAg=="
 }
