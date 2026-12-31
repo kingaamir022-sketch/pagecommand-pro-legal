@@ -1,13 +1,13 @@
 {
   "app": "PageCommand Pro",
-  "version": "2.76.50",
-  "notes": "Topbar fix: avatar aur profile switcher alag 44px button, Language globe pakka, notification read mark foran, Content Ideas khaali halat button",
-  "package": "update-2.76.50.json",
-  "packageSha256": "98cf292f2786dfb09964b0cb7ad89e398381478f2a9781b52cdbe8d96056927b",
-  "publishedAt": "2026-12-31T05:17:57.260094+00:00",
+  "version": "2.76.51",
+  "notes": "Content idea modal: button upar saaf, click par modal title focus, detail modal, chevron tooltip band",
+  "package": "update-2.76.51.json",
+  "packageSha256": "24aebf12342b3f4eabdfbc4a288217518d102931a4e0aee55c5caebc4d6e9824",
+  "publishedAt": "2026-12-31T06:31:45.701013+00:00",
   "clientVersion": "2.76.10",
   "clientPackage": "update-2.76.10.json",
   "clientPackageSha256": "2a4595d875864f578be8aa26fe6c41f7648e73834b0a83c7edad116c5f6d6951",
-  "signature": "8YHl0k3cYNCaH/uen0PO+OGtUvx+fPm7pwI2o5/F/NQpWEe4MFL4YAhKLBm4JDHEr6OettCZlLLJSpZYf55uDw==",
-  "signatureV2": "0kdU6CtAqSdqR/LiZQel/HZbDqBEmfsNzTbbUA4NRh7h27qYfGvbTNCSiEsh03qw+khRzsr0Ypk4FP+jamygAQ=="
+  "signature": "3nMn1jkPg8qh0E8PSC19HHaTJBFqAnEBVYpOYQv5B7MQ7YxjC7SuAeUOz721VF8/Zl6PicuNJCBN/osW+6UdCQ==",
+  "signatureV2": "v0++Br1YBhUHRWrqHhwevtPWJ3tmnjneanKrUMiuAL0p5stL241OAdvtgmPh24l78TBuqvwJgllw1Zs3+XkxBg=="
 }
