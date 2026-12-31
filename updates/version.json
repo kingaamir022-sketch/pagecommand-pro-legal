@@ -1,13 +1,13 @@
 {
   "app": "PageCommand Pro",
-  "version": "2.76.53",
-  "notes": "Grant jad fix: assigned_users business context, picker mein business-scoped user id, connected profile id Meta ko nahi jati",
-  "package": "update-2.76.53.json",
-  "packageSha256": "50e43d93aecd1771445c812b114fb47614d9cc77ccea3127d30249942dabbaf3",
-  "publishedAt": "2026-12-31T14:50:29.075842+00:00",
+  "version": "2.76.54",
+  "notes": "Picker flaw fix: tamam profiles ke business users + portfolio assets assigned + known log, revoke ke baad bhi banda picker mein",
+  "package": "update-2.76.54.json",
+  "packageSha256": "092e6b811f8eeaef828d7cce2ff072d84b4e62aaed1553a11d32a342a93774a5",
+  "publishedAt": "2026-12-31T18:23:10.539467+00:00",
   "clientVersion": "2.76.10",
   "clientPackage": "update-2.76.10.json",
   "clientPackageSha256": "2a4595d875864f578be8aa26fe6c41f7648e73834b0a83c7edad116c5f6d6951",
-  "signature": "ns2N1iKu44Ll/Y/XcIF3zjJFf3mDm8L8442RJ5EknB+uDALDiiE4RCwWvFzWu3iOkexs6zfzlrPETSSOuhHoAA==",
-  "signatureV2": "zbAcJiEKdSZwhRPkCEdkg/Wxhbs1Mr0p568xMgDdSDvTmo/YIwV6nntwVRSpOzwUsTLP/REXscXpZAklG8thAg=="
+  "signature": "s58JyjxRpH9H5/3os0ZVURC+tLGBf/vN5FnAoYDolJvS6+3sm3nhpThim5pAvPd1LJPUSKh2H6i4MIxYtvqWDQ==",
+  "signatureV2": "JLslAbvbUeNsfk1420av5Zxabtgjvq9hT7wwwFXEZmeh/FYGOl+hTORB7udbEjEpqsnpZJGNvFucX75w0yo4AQ=="
 }
