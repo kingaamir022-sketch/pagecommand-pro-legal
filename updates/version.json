@@ -1,13 +1,13 @@
 {
   "app": "PageCommand Pro",
-  "version": "2.76.48",
-  "notes": "Cards rangdar best design, har problem fix, data corrupt jad fix",
-  "package": "update-2.76.48.json",
-  "packageSha256": "63884af6ff018dcf2de7692f3e2537472b47fc56e181baf952f0d9dea51079bf",
-  "publishedAt": "2026-12-31T01:48:34.583881+00:00",
+  "version": "2.76.49",
+  "notes": "PC check fixes: ghalat hash error+Retry, in-app confirm modal, profile switcher 44px, Clients modal sticky buttons",
+  "package": "update-2.76.49.json",
+  "packageSha256": "838955bf9bdd9b0e38dac542fdbf6752e804ef54506212b45e568a9be605440f",
+  "publishedAt": "2026-12-31T02:58:59.445356+00:00",
   "clientVersion": "2.76.10",
   "clientPackage": "update-2.76.10.json",
   "clientPackageSha256": "2a4595d875864f578be8aa26fe6c41f7648e73834b0a83c7edad116c5f6d6951",
-  "signature": "DvHdj6R+i1uZBIXnTwUYAZgOUXk15k0ZOdS/MXLiWHouh+ImqeFaoeO4QnbZflWO6zPaxfqMg4eNZU+lwaesCA==",
-  "signatureV2": "yKfgetfH1yMdk1q/ZNr3a8iQ1zyE6WvCjo3h7K1jXSaaqiRWBTwrDSjygF7dinKgUTVKnQzyA7psUQw/mKY3Ag=="
+  "signature": "7/s/9abzljLpGTnLgA1cBcY5lx0MZcKvTBbI7LplBn7RJx0O/JyktO0Upu7usrcptLpG3jhUyUqQqUmZkkF9Dw==",
+  "signatureV2": "NVs/dwHzM8zsgCq2MI9rw5+g2iYyyRgIZIbQXDUzULm06D0c4Rwd3rwnoaP728ai6El51yOo2SfM6l2gkMHyCQ=="
 }
