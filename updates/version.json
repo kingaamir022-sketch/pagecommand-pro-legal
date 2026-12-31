@@ -1,13 +1,13 @@
 {
   "app": "PageCommand Pro",
-  "version": "2.76.47",
-  "notes": "PC check reh 15 fixes: notification detail, Customize Shortcuts head mein, change chip saaf labels, Settings/Share tab hit 44",
-  "package": "update-2.76.47.json",
-  "packageSha256": "c61bdf611a8441e36a36e3d37af8af0988938f0c82727bcc131a63f047b6b7eb",
-  "publishedAt": "2026-12-30T02:44:18.310211+00:00",
+  "version": "2.76.48",
+  "notes": "Cards rangdar best design, har problem fix, data corrupt jad fix",
+  "package": "update-2.76.48.json",
+  "packageSha256": "63884af6ff018dcf2de7692f3e2537472b47fc56e181baf952f0d9dea51079bf",
+  "publishedAt": "2026-12-31T01:48:34.583881+00:00",
   "clientVersion": "2.76.10",
   "clientPackage": "update-2.76.10.json",
   "clientPackageSha256": "2a4595d875864f578be8aa26fe6c41f7648e73834b0a83c7edad116c5f6d6951",
-  "signature": "/iXqDBE+sE4yxVf6TJR8PPr6/lEKOc5ng0WEFt6B+bdl8eTk7buWwDJbrN//jDy5SIqUogBGdQrA6SpFT7c9Aw==",
-  "signatureV2": "sH7eob6ie5n+FObJBNU8JtIe2cb//7lhdN82+PmMuPndsTBTVTc3Brwc/ar+m6vToL6hZPccU71occ+zZOg3Cg=="
+  "signature": "DvHdj6R+i1uZBIXnTwUYAZgOUXk15k0ZOdS/MXLiWHouh+ImqeFaoeO4QnbZflWO6zPaxfqMg4eNZU+lwaesCA==",
+  "signatureV2": "yKfgetfH1yMdk1q/ZNr3a8iQ1zyE6WvCjo3h7K1jXSaaqiRWBTwrDSjygF7dinKgUTVKnQzyA7psUQw/mKY3Ag=="
 }
