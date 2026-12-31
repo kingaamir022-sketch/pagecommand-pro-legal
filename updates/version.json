@@ -1,13 +1,13 @@
 {
   "app": "PageCommand Pro",
-  "version": "2.76.54",
-  "notes": "Picker flaw fix: tamam profiles ke business users + portfolio assets assigned + known log, revoke ke baad bhi banda picker mein",
-  "package": "update-2.76.54.json",
-  "packageSha256": "092e6b811f8eeaef828d7cce2ff072d84b4e62aaed1553a11d32a342a93774a5",
-  "publishedAt": "2026-12-31T18:23:10.539467+00:00",
+  "version": "2.76.55",
+  "notes": "Picker jad fix: tamam connected profiles ke token se har raasta, Amjad business_management baghair bhi picker mein, audit-recovered known id, picker check diag",
+  "package": "update-2.76.55.json",
+  "packageSha256": "04789d625660cab3bb0ae263843e09b1018547302ee7af5dc382ae208f6c7f79",
+  "publishedAt": "2026-12-31T23:33:29.427933+00:00",
   "clientVersion": "2.76.10",
   "clientPackage": "update-2.76.10.json",
   "clientPackageSha256": "2a4595d875864f578be8aa26fe6c41f7648e73834b0a83c7edad116c5f6d6951",
-  "signature": "s58JyjxRpH9H5/3os0ZVURC+tLGBf/vN5FnAoYDolJvS6+3sm3nhpThim5pAvPd1LJPUSKh2H6i4MIxYtvqWDQ==",
-  "signatureV2": "JLslAbvbUeNsfk1420av5Zxabtgjvq9hT7wwwFXEZmeh/FYGOl+hTORB7udbEjEpqsnpZJGNvFucX75w0yo4AQ=="
+  "signature": "nS0QEaLyDlUl6eBocbDCLr4Ko7V5PudtVse0QMVYsG/BOfqdd0ujoAdpKofg3Xk2o8XQLpnQmrxl+2IBqvg8Dg==",
+  "signatureV2": "qhPKB6tW28cm1X0UwgKZgVeYVcyJLEq5jJKfRP9AQ30685tPFj9rmfs7t+7MJHrTpVJ8g4YURvIWTb6bwMNVCw=="
 }
